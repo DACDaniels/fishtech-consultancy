@@ -1,0 +1,33 @@
+# Journey
+
+First draft from code and history, 2026-12-08. Reasons and lessons from past chats are added in a second pass.
+
+Upgrades, what was tried, and lessons. Newest at the top. Sources: the commit history and README.md. Decisions behind the site live in `blueacre-ops/docs/DECISIONS.md`.
+
+## 2026-10-09: ready for search, and the final brand
+
+**What happened.** Before going live, the site needed one clear public address for Google, and the brand was still being chosen between palettes.
+**What was tried.** A palette preview switch (?palette=a, b and c) to compare brand colours on the real page.
+**What worked.** Deep Ocean, Teal and Aqua Glow across the site, logo files, icons and share image, with the switch removed. One public address (www.fishtech.co.zw), a real sitemap in robots.txt, the founder named in structured data, and the Google Search Console verification tag. A map label that said "about 0 km" was fixed.
+**Lessons.** Compare brand options on the live page, not in isolation; let tests guard the search address.
+
+## 2026-10-05: Daniel's review, and an original hero
+
+**What happened.** The first rebuild borrowed a dot grid, glow orbs and floating chips from Daniel's developer portfolio page.
+**What was tried.** An original hero: pond light patterns, a school of fish, split-flap live prices and a depth gauge, with a motion system written up in docs/MOTION.md.
+**What worked.** That hero, plus Daniel's review: sales line wording, a searchable town picker, bird and predator nets, dam liners and leak repairs, an optional site visit, fish-health guidance and delivery prices.
+**Lessons.** To fill (second pass).
+
+## 2026-10-04: rebuilt in Astro with live prices
+
+**What happened.** The first site was a React single-page app with prices and some claims typed in by hand.
+**What was tried.** A rebuild as static Astro pages hosted on Vercel.
+**What worked.** Prices only from the WhatsApp assistant's price feed, saved at build time and refreshed in the browser; a WhatsApp lead tag on every link; invented figures, an unconfirmed testimonial and unpriced services removed after a fact check; 15 price tests and 16 browser tests. Two Vercel build failures were fixed by requiring Node 22 and dropping a checker whose TypeScript range broke the install.
+**Lessons.** One home for prices: the site follows the price policy and never keeps its own copy.
+
+## 2026-02-22: first production build
+
+**What happened.** FishTech Consultancy's first website went up.
+**What was tried.** A React single-page app built with Vite.
+**What worked.** To fill (second pass).
+**Lessons.** To fill (second pass).
