@@ -1,10 +1,10 @@
 <!-- status-header -->
 Status: Live at www.fishtech.co.zw (Astro rebuild with live prices and the Deep Ocean brand, last changed 2026-10-09)
 Priority: Occasional
-Next step: To fill (second pass); no planned work is written in the repository
+Next step: Codex builds the guides and town-page machine (docs/briefs/codex-task-guides-and-towns.md); Claude adds the nets guide and Harare, Masvingo and Chinhoyi
 Money: None recorded here; sales and income are tracked in blueacre-ops
 Blockers: None
-Last updated: 2026-12-08
+Last updated: 2026-12-21
 <!-- /status-header -->
 
 # FishTech Consultancy website: one-page summary
