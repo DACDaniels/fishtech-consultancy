@@ -8,3 +8,4 @@ No ideas or planned work are written in this repository yet; the website's brief
 |---|---|---|
 | Bold Teal and Sun palette, previewed with ?palette=c | Free | Dropped (Deep Ocean, Teal and Aqua Glow chosen on 2026-10-09) |
 | Founder section on the page | Free | Dropped (founder named in structured data only, by decision) |
+| Blog (guides) and programmatic town pages: one useful page per town from a town data file, made by code; brief in docs/briefs/blog-and-town-pages.md (command-centre D64) | Free | Planned: decisions in section 9 of the brief, then Codex builds |
