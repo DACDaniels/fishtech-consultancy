@@ -1,0 +1,62 @@
+---
+// Guide: bird and predator nets. Facts are sourced below; every price comes from the feed.
+import Guide from '../../layouts/Guide.astro';
+import Price from '../../components/Price.astro';
+import { guides } from '../../lib/guides';
+import { sizeLabel } from '../../lib/pricing';
+import { feed } from '../../lib/site';
+import type { QA } from '../../lib/faq';
+
+const guide = guides.find((g) => g.slug === 'bird-nets-for-fish-ponds')!;
+const checked = '2026-12-21';
+const sources = [
+  { title: 'César C. Alceste, "Advice for managing predatory birds, part 1", Global Seafood Alliance (27 November 2017)', url: 'https://www.globalseafood.org/advocate/advice-managing-predatory-birds-part-1/', checked },
+  { title: '"How to keep predators away from your fish pond", Daily Monitor (Uganda)', url: 'https://www.monitor.co.ug/uganda/magazines/farming/how-to-keep-predators-away-from-your-fish-pond-3212422', checked },
+  { title: 'Protecting farm structures and fish stocks, FAO fish farming training manual', url: 'https://www.fao.org/fishery/static/FAO_Training/FAO_Training/General/x6709e/x6709e04.htm', checked },
+];
+const questions: QA[] = [
+  { q: 'Does a small pond need a net?', a: ['Yes. A small pond full of young fish is the easiest place for a bird to feed, and the first weeks after stocking are when fish are smallest.'] },
+  { q: 'Can you net a pond you did not build?', a: ['Yes. We net any pond size, whoever built it. Send us its length and width on WhatsApp.'] },
+  { q: 'Can I collect a net and fit it myself?', a: ['Ask us on WhatsApp and we will give you a price for the net on its own.'] },
+];
+---
+<Guide {...guide} sources={sources} questions={questions}>
+  <p class="lede">If your pond is open to the sky, birds will find it. A net over the whole pond is the one protection that keeps working.</p>
+
+  <h2>Do you need a net?</h2>
+  <p>Herons, cormorants, kingfishers and egrets all hunt in fish ponds, and young fish (fingerlings) are their easiest meal. Cormorants are especially hard on young tilapia, and herons also wound bigger fish they cannot swallow. Wounded fish get stressed and fall sick, so the loss is bigger than the fish that are taken.</p>
+
+  <h2>Signs you are losing fish</h2>
+  <ul>
+    <li>Fewer fish come up at feeding time than you stocked.</li>
+    <li>Birds stand at the edge or dive into the pond, often early in the morning.</li>
+    <li>Fish have scratches or beak wounds.</li>
+  </ul>
+  <p>Watch at feeding time. If the numbers keep dropping and the water is fine, something is eating your fish.</p>
+
+  <h2>Not only birds</h2>
+  <p>Snakes, frogs (which eat fingerlings), large lizards and people also take fish. Clearing the bush around the pond removes hiding places, and a fence keeps out animals and thieves.</p>
+
+  <h2>What a net does</h2>
+  <p>A net stretched over the whole pond stops birds landing on it or diving in. Scarecrows, decoys and lines across the pond help for a while, but birds learn to ignore them.</p>
+
+  <h2>How we fit ours</h2>
+  <p>We net any pond size. Every net is cut 1 metre bigger than the pond on each side, so it overlaps the edges and is held down securely: a 10 × 10 m pond gets an 11 × 11 m net.</p>
+
+  <h2>What a net costs</h2>
+  <p>Net prices for our standard pond sizes. Other sizes are priced on WhatsApp.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">Pond size</th><th scope="col" class="price">Net price</th></tr></thead>
+      <tbody>{feed.bird_nets.map((n) => <tr><th scope="row">{sizeLabel(n.size)}</th><td class="price"><Price k={`net:${n.size}`} /></td></tr>)}</tbody>
+    </table>
+  </div>
+  <p>See the price of the pond itself on our <a href="/pond-prices">pond prices page</a>.</p>
+
+  <h2>Common mistakes</h2>
+  <ul>
+    <li>Stocking first and netting later. The first weeks, when the fish are smallest, are when birds take the most.</li>
+    <li>A net that stops short of the edges, so birds reach in from the bank.</li>
+    <li>Leaving bush right up to the pond, where snakes, frogs and thieves can hide.</li>
+  </ul>
+</Guide>
