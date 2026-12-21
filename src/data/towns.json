@@ -2,17 +2,84 @@
   "note": "Facts for the town pages. A town is built only when publish is true, and then every required field needs a source. Prices and distances come from the price feed, never from here.",
   "towns": {
     "Harare": {
-      "publish": false,
-      "province": "",
-      "district": "",
-      "farming_region": "",
-      "rainfall": "",
-      "cold_months": "",
-      "water": "",
-      "best_fish": "",
-      "local_note": "",
+      "publish": true,
+      "province": "Harare Province",
+      "district": "Harare district",
+      "farming_region": "Harare is in Natural Region II, with good, reliable summer rain: the region for intensive farming.",
+      "rainfall": "About 850 mm of rain a year, almost all of it from November to March, with January the wettest month at about 215 mm.",
+      "cold_months": "June and July are the coldest months, with nights down to about 8°C. Tilapia feed and grow slowly in cold water and can die near 11 to 12°C, so stock from about September, once the water warms, to give the fish the whole warm season to grow.",
+      "water": "The city's own water comes from Lake Chivero, a dam on the Manyame River south-west of Harare.",
+      "best_fish": "Tilapia. Harare's warm summers suit them, and the cool winter is the slow season.",
+      "local_note": "We build here. Our crew has dug and lined ponds just outside Harare, at Nyatsime, and finished them with bird and predator nets: the photos are on our home page.",
       "feed_note": "",
-      "sources": {}
+      "sources": {
+        "province": [
+          {
+            "title": "Harare Province, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Harare_Province",
+            "checked": "2026-12-21"
+          }
+        ],
+        "district": [
+          {
+            "title": "Harare Province, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Harare_Province",
+            "checked": "2026-12-21"
+          }
+        ],
+        "farming_region": [
+          {
+            "title": "Harare/Domboshava study site, Production and Conservation in Partnership",
+            "url": "https://www.rp-pcp.org/study-sites/harare-domboshava",
+            "checked": "2026-12-21"
+          },
+          {
+            "title": "Zimbabwe's natural regions, FAO",
+            "url": "https://www.fao.org/4/a0395e/a0395e06.htm",
+            "checked": "2026-12-21"
+          }
+        ],
+        "rainfall": [
+          {
+            "title": "Harare climate averages, weather-and-climate.com",
+            "url": "https://weather-and-climate.com/average-monthly-Rainfall-Temperature-Sunshine,Harare,Zimbabwe",
+            "checked": "2026-12-21"
+          }
+        ],
+        "cold_months": [
+          {
+            "title": "Harare climate averages, weather-and-climate.com",
+            "url": "https://weather-and-climate.com/average-monthly-Rainfall-Temperature-Sunshine,Harare,Zimbabwe",
+            "checked": "2026-12-21"
+          },
+          {
+            "title": "Nile tilapia, FAO",
+            "url": "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm",
+            "checked": "2026-12-21"
+          }
+        ],
+        "water": [
+          {
+            "title": "Lake Chivero, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Lake_Chivero",
+            "checked": "2026-12-21"
+          }
+        ],
+        "best_fish": [
+          {
+            "title": "Nile tilapia, FAO",
+            "url": "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm",
+            "checked": "2026-12-21"
+          }
+        ],
+        "local_note": [
+          {
+            "title": "Our work, FishTech",
+            "url": "https://www.fishtech.co.zw/#our-work",
+            "checked": "2026-12-21"
+          }
+        ]
+      }
     },
     "Masvingo": {
       "publish": true,

@@ -27,7 +27,7 @@ const FORBIDDEN = [
   '\\(pvt\\)', 'pvt', 'private limited', 'limited', 'ltd', 'registered in', 'registration number', 'incorporated',
   'consultancy', 'aquaculture group', 'blue acre', 'blue tech', 'blue fry', 'blue feed', 'blue cages', 'blue farms', 'blue commerce',
   'nust', 'azolla', 'profeeds', 'margin', 'biomass', 'camera', 'payback', 'investor', 'funding', 'valuation',
-  'tonnes', 'years experience', 'projects completed', 'mr moyo', '\\$235',
+  'tonnes', 'chadambuka', 'years experience', 'projects completed', 'mr moyo', '\\$235',
 ];
 
 async function noBlockedFeed(page: Page) {
@@ -205,8 +205,8 @@ for (const path of PUBLIC_PAGES) {
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', want);
     await expect(page.locator('meta[property="og:url"]')).toHaveAttribute('content', want);
     const ld = (await page.locator('script[type="application/ld+json"]').allTextContents()).join(' ');
-    expect(ld).toContain('"founder"');
-    expect(ld).toContain('Daniel Anesu Chadambuka');
+    expect(ld).not.toContain('"founder"');
+    expect(ld.toLowerCase()).not.toContain('chadambuka');
     expect(ld).not.toMatch(/https:\/\/fishtech\.co\.zw/);
   });
 }

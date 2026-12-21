@@ -9,6 +9,26 @@ Format: `### YYYY-MM-DD — short title`, then **Decision**, **Why**, **Affects*
 
 ---
 
+### 2026-12-21 — No person named on the site; boreholes on every town page; Harare published
+
+**Decision (Daniel, reviewing the preview).**
+- **No person is named anywhere on the site**: the footer credit "Built by Daniel Anesu Chadambuka" and
+  the founder in the structured data are removed, and a test now fails if "Chadambuka" appears in
+  page text or structured data. Reverses the founder credit of 2026-10-09
+  (`blueacre-ops/docs/DECISIONS.md`).
+- **Every town page says most farmers fill ponds from their own borehole**, and to have the water
+  tested for pH and salt before stocking; nearby dams and rivers follow as a second line. This text
+  is in the page design, so it applies to every town.
+- **Harare is published**, with FishTech's own work at Nyatsime as its local note.
+
+**Why.** Daniel does not want the site linked to him personally. Most clients use their own
+borehole, not dams or rivers.
+
+**Affects.** `src/components/Footer.astro`, `src/layouts/Base.astro`,
+`src/pages/fish-farming/[town].astro`, `src/data/towns.json`, `e2e/site.spec.ts`.
+
+---
+
 ### 2026-12-21 — Guides and town pages: how they are built
 
 **Decision.**
