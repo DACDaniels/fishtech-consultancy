@@ -1,7 +1,7 @@
 <!-- status-header -->
-Status: Live at www.fishtech.co.zw. Guides and town page templates are ready for review in pull request #10.
+Status: Live at www.fishtech.co.zw. First guide (bird and predator nets) and town pages (Harare, Masvingo, Chinhoyi) live since 2026-12-21
 Priority: Occasional
-Next step: Review the templates and first draft, then add the nets guide and sourced facts for Harare, Masvingo and Chinhoyi for Daniel to check on the preview.
+Next step: Watch Google Search Console; once the first pages are indexed, add the next batch of 5 to 10 towns (Marondera side and Mashonaland West first)
 Money: None recorded here; sales and income are tracked in blueacre-ops
 Blockers: None
 Last updated: 2026-12-21
@@ -42,7 +42,7 @@ People in Zimbabwe who want to start or grow fish farming: pond buyers, fingerli
 - On 2026-12-21 the guides section and town page generator were built on the preview branch. The guide list is empty and the three towns are drafts.
 
 ## Next steps
-Check the open questions in `docs/content/first-batch-draft.md` before publishing the first batch. Check the Vercel preview before merging, then watch indexing in Google Search Console before adding more towns.
+First batch is live (2026-12-21); indexing requested in Google Search Console. Next batch of 5 to 10 towns only once Search Console shows the first pages indexed. If nothing is indexed by about 18 January 2027, stop and find out why.
 
 ## Key files
 PROJECT.md (this), JOURNEY.md (what was tried and lessons), IDEAS.md (ideas, Free or Paid). README.md (how prices, search and tests work), docs/MOTION.md (the motion system).
