@@ -1,8 +1,8 @@
 # Brief: blog posts and town pages on fishtech.co.zw
 
-**Status:** brief, 2026-12-21. Written in the Command Centre (decision D64 there); decided and built
-here. Nothing in this brief is settled until the open decisions in section 9 are answered in this
-project and written down.
+**Status:** decided 2026-12-21 (section 9). Written in the Command Centre (decision D64 there);
+decided in `blueacre-ops/docs/DECISIONS.md` 2026-12-21 and `docs/DECISIONS.md` here. Build task for
+Codex: `docs/briefs/codex-task-guides-and-towns.md`.
 **Read first:** `PROJECT.md`, `KNOW.md`, the website brief and decisions in `blueacre-ops`
 (`docs/specs/website.md`, `docs/DECISIONS.md`), and `blueacre-ops/docs/finance/pricing-policy.md`.
 
@@ -129,19 +129,21 @@ sitemap output. Nothing FishTech-only inside the generator itself. Then it can l
 `client-site-template` as a feature for clients (plumber suburb pages, car hire route pages, clinic
 procedure pages). Do not build that now; just do not make it hard.
 
-## 9. Open decisions (settle all in one pass here)
+## 9. Decisions (settled 2026-12-21)
 
-| # | Decision | Recommendation |
+Recorded in `blueacre-ops/docs/DECISIONS.md` 2026-12-21; build details in `docs/DECISIONS.md`.
+
+| # | Decision | Settled |
 |---|---|---|
-| 1 | First batch size | 1 blog post and 3 town pages. Small enough to finish and check in a day. |
-| 2 | Which 3 towns first | The towns where most current leads come from (Daniel knows, or read the WhatsApp lead tags). If unsure: Harare, Norton (Lake Chivero side) and Masvingo: one big city, one known fish area, one far town. |
-| 3 | First blog post | Pond cost in Zimbabwe: it is the question closest to a sale, and prices are already live. |
-| 4 | Page addresses | `/fish-farming/<town>/` for towns and `/guides/<topic>/` for posts. Words people search beat "blog". |
-| 5 | Naming suppliers | Name only suppliers Daniel approves. Where none is confirmed, say "FishTech delivers feed and fingerlings to <town>". |
-| 6 | Minimum facts for a page | All "Yes" fields in section 4 filled and sourced; otherwise no page. |
-| 7 | Where decisions for this work are written | Website decisions have lived in `blueacre-ops/docs/DECISIONS.md` until now. Recommend: keep that, and also log the upgrade in this repository's JOURNEY.md and IDEAS.md. Challenge: having the website's decisions in a different repository from its code makes Codex miss them. Consider moving website decisions into this repository; that is a bigger change, so only if Daniel agrees. |
-| 8 | Codex setup | Codex works on a branch in this repository from this brief, opens a pull request, Claude reviews, Daniel looks at the Vercel preview, then rebase-merge. |
-| 9 | Batch size after the first | 5 to 10 towns, only after Search Console shows the first pages indexed. |
+| 1 | First batch size | 1 guide and 3 town pages, checked on a Vercel preview. |
+| 2 | Which 3 towns first | **Harare, Masvingo and Chinhoyi**, from where clients come from (bot client list, 2026-12-21). |
+| 3 | First guide | **Bird and predator nets.** Pond cost and feeding already have pages here (`pond-prices`, `start-fish-farming-zimbabwe`); a second page on the same question would compete with them. |
+| 4 | Page addresses | `/fish-farming/<town>` and `/guides/<topic>`, lowercase with hyphens, no trailing slash (this site uses `trailingSlash: 'never'`). |
+| 5 | Naming suppliers | **No supplier or competitor is named anywhere.** Pages say what FishTech supplies in that town (liners, nets, fingerlings, the feed products in the price feed), delivered there. |
+| 6 | Minimum facts for a page | Every "Yes" field in section 4 with a source, **plus the local note, now required**. Otherwise no page, and a published town missing any of them fails the build. |
+| 7 | Where decisions are written | Business and scope: `blueacre-ops/docs/DECISIONS.md`. How the site is built: `docs/DECISIONS.md` in this repository, so the builder reads them with the code. |
+| 8 | Codex setup | Codex builds on a branch here and opens a pull request; Claude reviews it in full and adds the researched content; Daniel checks the review and the Vercel preview; rebase-merge. |
+| 9 | Later batches | 5 to 10 towns, only once Search Console shows the first pages indexed. Not indexed 4 weeks after going live: stop and find out why. |
 
 ## 10. Git steps for every piece of work here
 

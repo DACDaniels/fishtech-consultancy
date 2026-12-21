@@ -1,0 +1,38 @@
+# Website decisions (how the site is built)
+
+Decisions about how fishtech.co.zw is built: addresses, data files, page designs, tests.
+Business and scope decisions (what we sell, prices, what the site may say) stay in
+`blueacre-ops/docs/DECISIONS.md`; read both. Newest at the top. Never edit a past entry; a
+reversal is a new entry that names the old one.
+
+Format: `### YYYY-MM-DD — short title`, then **Decision**, **Why**, **Affects**.
+
+---
+
+### 2026-12-21 — Guides and town pages: how they are built
+
+**Decision.**
+- **Addresses:** `/guides` (list), `/guides/<topic>` and `/fish-farming/<town>`, lowercase with
+  hyphens, no trailing slash (the site's `trailingSlash: 'never'` and `build.format: 'file'`). First
+  pages: `/guides/bird-nets-for-fish-ponds`, `/fish-farming/harare`, `/fish-farming/masvingo`,
+  `/fish-farming/chinhoyi`.
+- **Town facts** live in one file, `src/data/towns.json`. A town is built only when its entry says
+  `"publish": true`, and a published town with any required field or source missing **fails the
+  build** and the tests. Draft entries are allowed and build nothing.
+- **Town names** must match the price feed's `towns[].place` and `src/data/town-coords.json`
+  exactly; the delivery charge and distance come only from the price feed.
+- **No supplier is named.** The existing forbidden-words test (which already blocks "profeeds")
+  runs on every new page.
+- **Guides are `.astro` pages** under `src/pages/guides/` on one shared guide layout, so prices can
+  be read live from the feed. No new dependency (no MDX).
+- **The page check is general**: the field checker lives in `src/lib/pages.ts` with nothing
+  FishTech-specific in it, so it can move to `client-site-template` later.
+- **Every WhatsApp link** on these pages carries its own tag (`town-<slug>`, `guide-<slug>`), so
+  leads show which page sent them.
+
+**Why.** Daniel's decisions of 2026-12-21 (`blueacre-ops/docs/DECISIONS.md`); Google punishes thin
+pages that only swap a town's name, so the build refuses them.
+
+**Affects.** `src/data/towns.json`, `src/lib/pages.ts`, `src/lib/towns.ts`, `src/lib/guides.ts`,
+`src/pages/fish-farming/[town].astro`, `src/pages/guides/`, `src/pages/areas-we-cover.astro`, the
+header and footer, `tests/`, `e2e/`.
