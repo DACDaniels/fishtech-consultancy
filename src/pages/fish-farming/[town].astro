@@ -1,0 +1,115 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import Price from '../../components/Price.astro';
+import Sources from '../../components/Sources.astro';
+import WaButton from '../../components/WaButton.astro';
+import { sortedBands } from '../../lib/pricing';
+import { feed, SITE } from '../../lib/site';
+import { publishedTowns } from '../../lib/towns';
+
+export function getStaticPaths() {
+  const towns = publishedTowns();
+  const bands = sortedBands(feed);
+  const links = towns.map(({ name, slug }) => ({ name, slug }));
+  return towns.map((town) => ({
+    params: { town: town.slug },
+    props: {
+      town,
+      bandIndex: bands.indexOf(town.band),
+      others: links.filter((link) => link.slug !== town.slug),
+    },
+  }));
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { town, bandIndex, others } = Astro.props;
+const { name, slug, km } = town;
+const areas = { label: 'Areas we cover', href: '/areas-we-cover' };
+const breadcrumbs = {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+    { '@type': 'ListItem', position: 2, name: areas.label, item: SITE + areas.href },
+    { '@type': 'ListItem', position: 3, name, item: `${SITE}/fish-farming/${slug}` },
+  ],
+};
+const service = {
+  '@context': 'https://schema.org', '@type': 'Service',
+  serviceType: 'Fish pond construction',
+  areaServed: { '@type': 'City', name },
+  provider: { '@id': `${SITE}/#fishtech` },
+};
+---
+<Base
+  title={`Fish farming in ${name}, Zimbabwe | Ponds, fingerlings and feed | FishTech`}
+  description={`${town.farming_region} ${town.water} ${town.best_fish}`}
+  jsonLd={[breadcrumbs, service]}
+>
+  <PageHero title={`Fish farming in ${name}`} crumb={name} middle={areas}>
+    <p class="lede">{town.district}, {town.province}</p>
+  </PageHero>
+
+  <article class="wrap town">
+    <div class="prose">
+      <h2>Climate and when to stock</h2>
+      <p>{town.farming_region}</p>
+      <p>{town.rainfall}</p>
+      <p>{town.cold_months}</p>
+
+      <h2>Water for your pond</h2>
+      <p>{town.water}</p>
+
+      <h2>Which fish do well</h2>
+      <p>{town.best_fish}</p>
+    </div>
+
+    <div class="prose supplies">
+      <h2>What FishTech supplies in {name}</h2>
+      <p>FishTech delivers pond liners, nets, tilapia fingerlings and fish feed to {name}.</p>
+      <ul>
+        <li>Pond digging and HDPE dam liner from <Price k="pond-from" /></li>
+        <li>Bird and predator nets from <Price k="net-from" /></li>
+        <li>Tilapia fingerlings at <Price k="fingerlings" /> per {feed.fingerlings.per.toLocaleString('en-US')}</li>
+        <li>Fish feed including {feed.feed.map((item) => item.product).join(', ')}</li>
+      </ul>
+      {town.feed_note?.trim() && <p>{town.feed_note}</p>}
+
+      <h2>Delivery to {name}</h2>
+      <p>
+        {km === 0 ? `${name} is within the first delivery band.` : `${name} is about ${km} km by road from Harare.`}{' '}
+        Delivery and logistics cost <strong><Price k={`band:${bandIndex}`} /></strong> per order.
+      </p>
+    </div>
+
+    <div class="prose">
+      <aside class="stack local">
+        <h2>Local note</h2>
+        <p>{town.local_note}</p>
+      </aside>
+      <h2>Get a price</h2>
+      <div class="btn-row">
+        <WaButton tag={`town-${slug}`} message={`Hi FishTech, I'm near ${name} and would like a price for a fish pond.`} />
+        <a class="btn btn-line" href="/pond-prices">See pond prices</a>
+      </div>
+
+      {others.length > 0 && (
+        <>
+          <h2>Other towns we have pages for</h2>
+          <ul>{others.map((other) => <li><a href={`/fish-farming/${other.slug}`}>{other.name}</a></li>)}</ul>
+        </>
+      )}
+      <Sources title="Where these facts come from" sources={town.references} />
+    </div>
+  </article>
+</Base>
+
+<style>
+  .town { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 3rem; align-items: start; padding-bottom: 6rem; }
+  .town h2:first-child { margin-top: 0; }
+  .supplies, .local { background: var(--white); border-radius: var(--radius); padding: clamp(1.25rem, 3vw, 2rem); }
+  .supplies h2, .local h2 { font-size: var(--step-3); }
+  .local { border-left: 4px solid var(--teal); }
+  @media (max-width: 860px) { .town { grid-template-columns: minmax(0, 1fr); } }
+</style>

@@ -1,0 +1,44 @@
+{
+  "note": "Facts for the town pages. A town is built only when publish is true, and then every required field needs a source. Prices and distances come from the price feed, never from here.",
+  "towns": {
+    "Harare": {
+      "publish": false,
+      "province": "",
+      "district": "",
+      "farming_region": "",
+      "rainfall": "",
+      "cold_months": "",
+      "water": "",
+      "best_fish": "",
+      "local_note": "",
+      "feed_note": "",
+      "sources": {}
+    },
+    "Masvingo": {
+      "publish": false,
+      "province": "",
+      "district": "",
+      "farming_region": "",
+      "rainfall": "",
+      "cold_months": "",
+      "water": "",
+      "best_fish": "",
+      "local_note": "",
+      "feed_note": "",
+      "sources": {}
+    },
+    "Chinhoyi": {
+      "publish": false,
+      "province": "",
+      "district": "",
+      "farming_region": "",
+      "rainfall": "",
+      "cold_months": "",
+      "water": "",
+      "best_fish": "",
+      "local_note": "",
+      "feed_note": "",
+      "sources": {}
+    }
+  }
+}

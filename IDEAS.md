@@ -2,10 +2,10 @@
 
 Each labelled Free or Paid, with a status.
 
-No ideas or planned work are written in this repository yet; the website's brief and decisions live in `blueacre-ops`. To fill (second pass).
+The website decisions live in `docs/DECISIONS.md`. Business decisions live in `blueacre-ops`.
 
 | Idea | Free or Paid | Status |
 |---|---|---|
 | Bold Teal and Sun palette, previewed with ?palette=c | Free | Dropped (Deep Ocean, Teal and Aqua Glow chosen on 2026-10-09) |
 | Founder section on the page | Free | Dropped (founder named in structured data only, by decision) |
-| Blog (guides) and programmatic town pages: one useful page per town from a town data file, made by code; brief in docs/briefs/blog-and-town-pages.md (command-centre D64) | Free | Decided 2026-12-21 (docs/DECISIONS.md); being built: nets guide plus Harare, Masvingo and Chinhoyi first |
+| Guides and town pages from sourced local facts (docs/briefs/blog-and-town-pages.md, command-centre D64) | Free | Templates and publication checks built 2026-12-21 in pull request #10. The nets guide and the first three towns await content review. |

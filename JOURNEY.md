@@ -4,6 +4,12 @@ First draft from code and history, 2026-12-08. Reasons and lessons from past cha
 
 Upgrades, what was tried, and lessons. Newest at the top. Sources: the commit history and README.md. Decisions behind the site live in `blueacre-ops/docs/DECISIONS.md`.
 
+## 2026-12-21: guides and town pages ready for content
+
+**What changed.** Built the Guides list, a shared article layout and a town page template. The areas list links only to published towns. The guide list is empty and Harare, Masvingo and Chinhoyi remain drafts pending content review.
+**What we checked.** A published town with missing facts or sources stops the build. Sample data lets us test publication without putting unfinished pages in search results.
+**Lesson.** The delivery calculator accepts partial names. Town pages need an exact match in both the feed and the map so each page shows the correct delivery charge.
+
 ## 2026-10-09: ready for search, and the final brand
 
 **What happened.** Before going live, the site needed one clear public address for Google, and the brand was still being chosen between palettes.

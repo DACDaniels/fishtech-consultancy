@@ -6,7 +6,9 @@ import DeliveryChecker from '../components/DeliveryChecker.astro';
 import WaButton from '../components/WaButton.astro';
 import { feed } from '../lib/site';
 import { bandFor, bandLabel, sortedBands, usd } from '../lib/pricing';
+import { publishedTowns } from '../lib/towns';
 
+const pages = new Map(publishedTowns().map((t) => [t.name, `/fish-farming/${t.slug}`]));
 const bands = sortedBands(feed);
 const groups = bands.map((b, i) => ({
   band: b, i,
@@ -42,7 +44,12 @@ const groups = bands.map((b, i) => ({
         {groups.map((g) => (
           <div class="band-col">
             <h3><span class={`key b${g.i + 1}`}></span>{bandLabel(g.band)} <strong class="num" data-price={`band:${g.i}`}>{usd(g.band.price)}</strong></h3>
-            <ul>{g.towns.map((t) => <li><span>{t.place}</span><span class="num muted">{t.km} km</span></li>)}</ul>
+            <ul>{g.towns.map((t) => (
+              <li>
+                {pages.has(t.place) ? <a href={pages.get(t.place)}>{t.place}</a> : <span>{t.place}</span>}
+                <span class="num muted">{t.km} km</span>
+              </li>
+            ))}</ul>
           </div>
         ))}
       </div>
