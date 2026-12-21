@@ -15,30 +15,194 @@
       "sources": {}
     },
     "Masvingo": {
-      "publish": false,
-      "province": "",
-      "district": "",
-      "farming_region": "",
-      "rainfall": "",
-      "cold_months": "",
-      "water": "",
-      "best_fish": "",
-      "local_note": "",
+      "publish": true,
+      "province": "Masvingo Province",
+      "district": "Masvingo district",
+      "farming_region": "Most of Masvingo district is in Natural Region IV, with parts in III and V. That means less rain, droughts and dry spells, so a pond here needs water that lasts through the dry season.",
+      "rainfall": "A normal year brings about 600 to 735 mm of rain, from November to March, with December the wettest month. It swings widely: the district recorded only 390 mm in 2018/19 and 980 mm in 2021.",
+      "cold_months": "June and July are the coldest months, with nights down to about 9°C. Tilapia feed and grow slowly when the water is cold and can die near 11 to 12°C, so stock from about September. Summers are hot (October averages about 30°C), which gives tilapia a long growing season.",
+      "water": "The town's water comes from Lake Mutirikwi (Kyle Dam). The district has four major dams, Mutirikwi, Bangala, Muzhwi and Tugwi-Mukosi, and 49 weir dams.",
+      "best_fish": "Tilapia. Masvingo's heat suits them well. The risk here is water running short in a dry year, not cold.",
+      "local_note": "Fish farming is already growing here: the district counts 109 fish ponds, and Tugwi-Mukosi, Zimbabwe's largest inland dam, was stocked with 200,000 tilapia fingerlings in 2017 to start a national fish programme.",
       "feed_note": "",
-      "sources": {}
+      "sources": {
+        "province": [
+          {
+            "title": "Masvingo, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Masvingo",
+            "checked": "2026-12-21"
+          }
+        ],
+        "district": [
+          {
+            "title": "Masvingo, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Masvingo",
+            "checked": "2026-12-21"
+          }
+        ],
+        "farming_region": [
+          {
+            "title": "Masvingo District Food and Nutrition Security Profile, Food and Nutrition Council (2022)",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Masvingo-District-Profile.pdf",
+            "checked": "2026-12-21"
+          }
+        ],
+        "rainfall": [
+          {
+            "title": "Masvingo District Food and Nutrition Security Profile, Food and Nutrition Council (2022)",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Masvingo-District-Profile.pdf",
+            "checked": "2026-12-21"
+          },
+          {
+            "title": "Masvingo climate averages, weather-and-climate.com",
+            "url": "https://weather-and-climate.com/average-monthly-Rainfall-Temperature-Sunshine,Masvingo,Zimbabwe",
+            "checked": "2026-12-21"
+          },
+          {
+            "title": "Masvingo, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Masvingo",
+            "checked": "2026-12-21"
+          }
+        ],
+        "cold_months": [
+          {
+            "title": "Masvingo climate averages, weather-and-climate.com",
+            "url": "https://weather-and-climate.com/average-monthly-Rainfall-Temperature-Sunshine,Masvingo,Zimbabwe",
+            "checked": "2026-12-21"
+          },
+          {
+            "title": "Nile tilapia, FAO",
+            "url": "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm",
+            "checked": "2026-12-21"
+          }
+        ],
+        "water": [
+          {
+            "title": "Masvingo, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Masvingo",
+            "checked": "2026-12-21"
+          },
+          {
+            "title": "Masvingo District Food and Nutrition Security Profile, Food and Nutrition Council (2022)",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Masvingo-District-Profile.pdf",
+            "checked": "2026-12-21"
+          }
+        ],
+        "best_fish": [
+          {
+            "title": "Nile tilapia, FAO",
+            "url": "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm",
+            "checked": "2026-12-21"
+          },
+          {
+            "title": "Masvingo District Food and Nutrition Security Profile, Food and Nutrition Council (2022)",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Masvingo-District-Profile.pdf",
+            "checked": "2026-12-21"
+          }
+        ],
+        "local_note": [
+          {
+            "title": "Masvingo District Food and Nutrition Security Profile, Food and Nutrition Council (2022)",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Masvingo-District-Profile.pdf",
+            "checked": "2026-12-21"
+          },
+          {
+            "title": "Zimbabwe embarks on ambitious tilapia programme, The Fish Site (14 June 2017)",
+            "url": "https://thefishsite.com/articles/zimbabwe-embarks-on-ambitious-tilapia-programme",
+            "checked": "2026-12-21"
+          }
+        ]
+      }
     },
     "Chinhoyi": {
-      "publish": false,
-      "province": "",
-      "district": "",
-      "farming_region": "",
-      "rainfall": "",
-      "cold_months": "",
-      "water": "",
-      "best_fish": "",
-      "local_note": "",
+      "publish": true,
+      "province": "Mashonaland West Province",
+      "district": "Makonde district",
+      "farming_region": "About 80% of Makonde district is in Natural Region IIa, with reliable summer rain and few severe dry spells. The rest is Region III (15%) and IV (5%).",
+      "rainfall": "About 845 mm of rain a year, from November to March, with January the wettest month at about 230 mm. It varies: the district had 520 mm in 2018/19 and 990 mm in 2016/17.",
+      "cold_months": "June and July are the coldest months, with nights around 10°C; October is the hottest, at about 32°C. Tilapia grow slowly in cold water and can die near 11 to 12°C, so stock from about September.",
+      "water": "Chinhoyi sits on the west bank of the Manyame River. Makonde district has 16 major dams; the largest are Biri Dam and Two Tree Dam.",
+      "best_fish": "Tilapia, with good rain for keeping ponds full.",
+      "local_note": "Biri Dam, the district's largest at 78,000 megalitres, together with the Manyame, Mupfure and Angwa rivers, makes Makonde one of the better-watered districts for fish ponds.",
       "feed_note": "",
-      "sources": {}
+      "sources": {
+        "province": [
+          {
+            "title": "Chinhoyi, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Chinhoyi",
+            "checked": "2026-12-21"
+          }
+        ],
+        "district": [
+          {
+            "title": "Chinhoyi, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Chinhoyi",
+            "checked": "2026-12-21"
+          }
+        ],
+        "farming_region": [
+          {
+            "title": "Makonde District Food and Nutrition Security Profile, Food and Nutrition Council (2022)",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Makonde-District-Profile.pdf",
+            "checked": "2026-12-21"
+          }
+        ],
+        "rainfall": [
+          {
+            "title": "Chinhoyi climate averages, weather-and-climate.com",
+            "url": "https://weather-and-climate.com/average-monthly-Rainfall-Temperature-Sunshine,Chinhoyi,Zimbabwe",
+            "checked": "2026-12-21"
+          },
+          {
+            "title": "Makonde District Food and Nutrition Security Profile, Food and Nutrition Council (2022)",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Makonde-District-Profile.pdf",
+            "checked": "2026-12-21"
+          }
+        ],
+        "cold_months": [
+          {
+            "title": "Chinhoyi climate averages, weather-and-climate.com",
+            "url": "https://weather-and-climate.com/average-monthly-Rainfall-Temperature-Sunshine,Chinhoyi,Zimbabwe",
+            "checked": "2026-12-21"
+          },
+          {
+            "title": "Nile tilapia, FAO",
+            "url": "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm",
+            "checked": "2026-12-21"
+          }
+        ],
+        "water": [
+          {
+            "title": "Chinhoyi, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Chinhoyi",
+            "checked": "2026-12-21"
+          },
+          {
+            "title": "Makonde District Food and Nutrition Security Profile, Food and Nutrition Council (2022)",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Makonde-District-Profile.pdf",
+            "checked": "2026-12-21"
+          }
+        ],
+        "best_fish": [
+          {
+            "title": "Nile tilapia, FAO",
+            "url": "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm",
+            "checked": "2026-12-21"
+          },
+          {
+            "title": "Makonde District Food and Nutrition Security Profile, Food and Nutrition Council (2022)",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Makonde-District-Profile.pdf",
+            "checked": "2026-12-21"
+          }
+        ],
+        "local_note": [
+          {
+            "title": "Makonde District Food and Nutrition Security Profile, Food and Nutrition Council (2022)",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Makonde-District-Profile.pdf",
+            "checked": "2026-12-21"
+          }
+        ]
+      }
     }
   }
 }
