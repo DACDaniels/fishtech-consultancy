@@ -1,8 +1,21 @@
 import { expect, test, type Page } from '@playwright/test';
 import feedJson from '../src/data/prices.json' with { type: 'json' };
+import townData from '../src/data/towns.json' with { type: 'json' };
+import { guides } from '../src/lib/guides';
+import { slugify } from '../src/lib/pages';
+import { bandFor, sortedBands } from '../src/lib/pricing';
 
 const feed = feedJson as any;
-const PAGES = ['/', '/pond-prices', '/start-fish-farming-zimbabwe', '/areas-we-cover', '/404'];
+const towns = Object.entries(townData.towns).map(([name, entry]) => ({
+  name, path: `/fish-farming/${slugify(name)}`, published: entry.publish === true,
+}));
+const published = towns.filter((town) => town.published);
+const PUBLIC_PAGES = [
+  '/', '/pond-prices', '/start-fish-farming-zimbabwe', '/areas-we-cover', '/guides',
+  ...published.map((town) => town.path),
+  ...guides.map((guide) => `/guides/${guide.slug}`),
+];
+const PAGES = [...PUBLIC_PAGES, '/404'];
 const price = (size: string, micron: number) => feed.ponds.prices.find((p: any) => p.size === size && p.micron === micron).price;
 const net = (size: string) => feed.bird_nets.find((n: any) => n.size === size).price;
 const band = (km: number) => feed.delivery.bands.find((b: any) => b.to_km === null || km <= b.to_km).price;
@@ -54,6 +67,45 @@ for (const path of PAGES) {
     await page.goto(path);
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
     expect(overflow).toBeLessThanOrEqual(0);
+  });
+}
+
+test('the guide list links to registered guides, newest first', async ({ page }) => {
+  await noBlockedFeed(page);
+  await page.goto('/guides');
+  const links = await page.locator('main article h2 a').evaluateAll((items) => items.map((a) => a.getAttribute('href')));
+  const ordered = [...guides].sort((a, b) => b.updated.localeCompare(a.updated));
+  expect(links).toEqual(ordered.map(({ slug }) => `/guides/${slug}`));
+});
+
+for (const { slug, title, updated } of guides) {
+  test(`/guides/${slug}: matches its listing and links to the calculator and WhatsApp`, async ({ page }) => {
+    await noBlockedFeed(page);
+    await page.goto(`/guides/${slug}`);
+    await expect(page.locator('h1')).toHaveText(title);
+    await expect(page.locator('.page-hero time')).toHaveAttribute('datetime', updated);
+    await expect(page.locator('main a[href="/#prices"]').first()).toBeVisible();
+    await expect(page.locator(`main [data-wa-tag="guide-${slug}"]`)).toBeVisible();
+  });
+}
+
+test('the areas list links only to published towns', async ({ page }) => {
+  await noBlockedFeed(page);
+  await page.goto('/areas-we-cover');
+  for (const town of towns) {
+    await expect(page.locator(`.bands a[href="${town.path}"]`)).toHaveCount(town.published ? 1 : 0);
+  }
+});
+
+for (const { name, path } of published) {
+  test(`${path}: delivery matches the town's band in the feed`, async ({ page }) => {
+    await noBlockedFeed(page);
+    await page.goto(path);
+    const { km } = feedJson.towns.find((town) => town.place === name)!;
+    const delivery = bandFor(feed, km);
+    const index = sortedBands(feed).indexOf(delivery);
+    await expect(page.locator(`[data-price="band:${index}"]`)).toHaveText(usd(delivery.price));
+    await expect(page.locator(`main [data-wa-tag="town-${slugify(name)}"]`)).toBeVisible();
   });
 }
 
@@ -145,7 +197,7 @@ test.describe('with motion', () => {
 // Search: one public address everywhere, and nothing that sends Google elsewhere.
 const ADDRESS = 'https://www.fishtech.co.zw';
 
-for (const path of ['/', '/pond-prices', '/start-fish-farming-zimbabwe', '/areas-we-cover']) {
+for (const path of PUBLIC_PAGES) {
   test(`${path}: canonical and share address use ${ADDRESS}`, async ({ page }) => {
     await noBlockedFeed(page);
     await page.goto(path);
@@ -167,8 +219,11 @@ test('robots.txt points at the real sitemap, and the sitemap uses the public add
   const index = await (await request.get('/sitemap-index.xml')).text();
   expect(index).toContain(`${ADDRESS}/sitemap-0.xml`);
   const urls = await (await request.get('/sitemap-0.xml')).text();
-  for (const p of ['/', '/pond-prices', '/start-fish-farming-zimbabwe', '/areas-we-cover']) {
+  for (const p of PUBLIC_PAGES) {
     expect(urls).toContain(`<loc>${ADDRESS}${p}</loc>`);
+  }
+  for (const town of towns.filter((town) => !town.published)) {
+    expect(urls).not.toContain(`${ADDRESS}${town.path}`);
   }
   expect(urls).not.toContain('https://fishtech.co.zw');
 });

@@ -1,0 +1,26 @@
+{
+  "towns": {
+    "Harare": {
+      "publish": true,
+      "province": "Sample province",
+      "district": "Sample district",
+      "farming_region": "Sample region",
+      "rainfall": "Sample rainfall text",
+      "cold_months": "Sample cold months text",
+      "water": "Sample water text",
+      "best_fish": "Sample fish text",
+      "local_note": "Sample local note",
+      "feed_note": "",
+      "sources": {
+        "province": [{ "title": "Sample location", "url": "https://example.org/location", "checked": "2026-12-21" }],
+        "district": [{ "title": "Sample location", "url": "https://example.org/location", "checked": "2026-12-21" }],
+        "farming_region": [{ "title": "Sample climate", "url": "https://example.org/climate", "checked": "2026-12-21" }],
+        "rainfall": [{ "title": "Sample climate", "url": "https://example.org/climate", "checked": "2026-12-21" }],
+        "cold_months": [{ "title": "Sample climate", "url": "https://example.org/climate", "checked": "2026-12-21" }],
+        "water": [{ "title": "Sample water", "url": "https://example.org/water", "checked": "2026-12-21" }],
+        "best_fish": [{ "title": "Sample fish", "url": "https://example.org/fish", "checked": "2026-12-21" }],
+        "local_note": [{ "title": "Sample note", "url": "https://example.org/note", "checked": "2026-12-21" }]
+      }
+    }
+  }
+}

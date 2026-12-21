@@ -1,0 +1,47 @@
+---
+import Base from './Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Faq from '../components/Faq.astro';
+import Sources from '../components/Sources.astro';
+import WaButton from '../components/WaButton.astro';
+import { faqJsonLd, type QA } from '../lib/faq';
+import type { Guide } from '../lib/guides';
+import type { Source } from '../lib/pages';
+import { SITE } from '../lib/site';
+
+interface Props extends Guide { sources: Source[]; questions?: QA[] }
+const { title, description, slug, updated, sources, questions = [] } = Astro.props;
+const article = {
+  '@context': 'https://schema.org', '@type': 'Article',
+  headline: title, dateModified: updated,
+  publisher: { '@id': `${SITE}/#fishtech` },
+};
+const jsonLd = questions.length ? [article, faqJsonLd(questions)] : [article];
+---
+<Base title={`${title} | FishTech`} description={description} jsonLd={jsonLd}>
+  <PageHero title={title} crumb={title} middle={{ href: '/guides', label: 'Guides' }}>
+    <p class="updated muted">Updated <time datetime={updated}>{updated}</time></p>
+  </PageHero>
+  <article>
+    <div class="wrap">
+      <div class="prose"><slot /></div>
+    </div>
+    {questions.length > 0 && <Faq items={questions} />}
+    <div class="wrap closing">
+      <div class="prose">
+        <h2>Get a price</h2>
+        <div class="btn-row">
+          <WaButton tag={`guide-${slug}`} />
+          <a class="btn btn-line" href="/#prices">Use the pond calculator</a>
+        </div>
+        <Sources sources={sources} />
+      </div>
+    </div>
+  </article>
+</Base>
+
+<style>
+  .updated { margin-top: 1rem; }
+  .closing { padding-bottom: 6rem; }
+  .closing h2 { border-top: 2px solid var(--deep); padding-top: 2rem; }
+</style>

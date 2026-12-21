@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import { guides } from '../../lib/guides';
+
+const newestFirst = [...guides].sort((a, b) => b.updated.localeCompare(a.updated));
+---
+<Base
+  title="Fish farming guides for Zimbabwe | FishTech"
+  description="Find practical guides to planning and running a fish pond in Zimbabwe."
+>
+  <PageHero title="Fish farming guides" crumb="Guides" />
+  <div class="wrap guides">
+    {newestFirst.length === 0 && (
+      <p class="lede">Planning your first pond? See <a href="/start-fish-farming-zimbabwe">how to start fish farming in Zimbabwe</a>.</p>
+    )}
+    {newestFirst.map(({ slug, title, description, updated }) => (
+      <article class="stack">
+        <h2><a href={`/guides/${slug}`}>{title}</a></h2>
+        <p>{description}</p>
+        <p class="muted small">Updated <time datetime={updated}>{updated}</time></p>
+      </article>
+    ))}
+  </div>
+</Base>
+
+<style>
+  .guides { padding-bottom: 6rem; }
+  article { max-width: 44rem; border-top: 1px solid var(--line); padding-block: 2rem; }
+  h2 { font-size: var(--step-4); }
+</style>
