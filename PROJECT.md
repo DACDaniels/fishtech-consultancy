@@ -1,7 +1,7 @@
 <!-- status-header -->
 Status: Live at www.fishtech.co.zw. First guide (bird and predator nets) and town pages (Harare, Masvingo, Chinhoyi) live since 2026-12-21; five more towns since 2026-12-30. Second guide (how many fish in a pond) live since 2026-12-30
 Priority: Occasional
-Next step: Watch views and WhatsApp leads by page for the eight towns, then choose a third batch
+Next step: Publish the photos on town pages and guides, then watch views and WhatsApp leads by page for the eight towns, then choose a third batch
 Money: None recorded here; sales and income are tracked in blueacre-ops
 Blockers: None
 Last updated: 2026-12-30

@@ -2,9 +2,11 @@
 import type { InferGetStaticPropsType } from 'astro';
 import Base from '../../layouts/Base.astro';
 import PageHero from '../../components/PageHero.astro';
+import Photo from '../../components/Photo.astro';
 import Price from '../../components/Price.astro';
 import Sources from '../../components/Sources.astro';
 import WaButton from '../../components/WaButton.astro';
+import { townPhotos } from '../../lib/photos';
 import { sortedBands } from '../../lib/pricing';
 import { feed, SITE } from '../../lib/site';
 import { publishedTowns } from '../../lib/towns';
@@ -26,6 +28,9 @@ export function getStaticPaths() {
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 const { town, bandIndex, others } = Astro.props;
 const { name, slug, km } = town;
+const pair = townPhotos[name];
+if (!pair) throw new Error(`${name}: add two photos in src/lib/photos.ts`);
+const [top, second] = pair;
 const areas = { label: 'Areas we cover', href: '/areas-we-cover' };
 const breadcrumbs = {
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
@@ -39,6 +44,7 @@ const service = {
   '@context': 'https://schema.org', '@type': 'Service',
   serviceType: 'Fish pond construction',
   areaServed: { '@type': 'City', name },
+  image: SITE + top.src.src,
   provider: { '@id': `${SITE}/#fishtech` },
 };
 ---
@@ -50,6 +56,8 @@ const service = {
   <PageHero title={`Fish farming in ${name}`} crumb={name} middle={areas}>
     <p class="lede">{town.district}, {town.province}</p>
   </PageHero>
+
+  <div class="wrap top-photo"><Photo photo={top} wide eager /></div>
 
   <article class="wrap town">
     <div class="prose">
@@ -89,6 +97,7 @@ const service = {
         <h2>Local note</h2>
         <p>{town.local_note}</p>
       </aside>
+      <Photo photo={second} />
       <h2>Get a price</h2>
       <div class="btn-row">
         <WaButton tag={`town-${slug}`} message={`Hi FishTech, I'm near ${name} and would like a price for a fish pond.`} />
@@ -107,6 +116,7 @@ const service = {
 </Base>
 
 <style>
+  .top-photo { margin-bottom: 3rem; }
   .town { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 3rem; align-items: start; padding-bottom: 6rem; }
   .town h2:first-child { margin-top: 0; }
   .supplies, .local { background: var(--white); border-radius: var(--radius); padding: clamp(1.25rem, 3vw, 2rem); }

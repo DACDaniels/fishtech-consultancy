@@ -1,8 +1,10 @@
 ---
 // Guide: bird and predator nets. Facts are sourced below; every price comes from the feed.
 import Guide from '../../layouts/Guide.astro';
+import Photo from '../../components/Photo.astro';
 import Price from '../../components/Price.astro';
 import { guides } from '../../lib/guides';
+import { photos } from '../../lib/photos';
 import { sizeLabel } from '../../lib/pricing';
 import { feed } from '../../lib/site';
 import type { QA } from '../../lib/faq';
@@ -23,6 +25,8 @@ const questions: QA[] = [
 <Guide {...guide} sources={sources} questions={questions}>
   <p class="lede">If your pond is open to the sky, birds will find it. A net over the whole pond is the one protection that keeps working.</p>
 
+  <Photo photo={photos.netsClose} eager />
+
   <h2>Do you need a net?</h2>
   <p>Herons, cormorants, kingfishers and egrets all hunt in fish ponds, and young fish (fingerlings) are their easiest meal. Cormorants are especially hard on young tilapia, and herons also wound bigger fish they cannot swallow. Wounded fish get stressed and fall sick, so the loss is bigger than the fish that are taken.</p>
 
@@ -40,8 +44,12 @@ const questions: QA[] = [
   <h2>What a net does</h2>
   <p>A net stretched over the whole pond stops birds landing on it or diving in. Scarecrows, decoys and lines across the pond help for a while, but birds learn to ignore them.</p>
 
+  <Photo photo={photos.fishNet} />
+
   <h2>How we fit ours</h2>
   <p>We net any pond size. Every net is cut 1 metre bigger than the pond on each side, so it overlaps the edges and is held down securely: a 10 × 10 m pond gets an 11 × 11 m net.</p>
+
+  <Photo photo={photos.nets} />
 
   <h2>What a net costs</h2>
   <p>Net prices for our standard pond sizes. Other sizes are priced on WhatsApp.</p>

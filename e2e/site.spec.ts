@@ -109,6 +109,21 @@ for (const { name, path } of published) {
   });
 }
 
+for (const path of [...published.map((town) => town.path), ...guides.map((guide) => `/guides/${guide.slug}`)]) {
+  test(`${path}: shows our photos, each described and captioned`, async ({ page }) => {
+    await noBlockedFeed(page);
+    await page.goto(path);
+    const figures = page.locator('main figure');
+    expect(await figures.count()).toBeGreaterThanOrEqual(2);
+    for (const figure of await figures.all()) {
+      await expect(figure.locator('img')).toHaveAttribute('alt', /\S{3,}/);
+      await expect(figure.locator('figcaption')).not.toBeEmpty();
+      await figure.scrollIntoViewIfNeeded();
+      await expect.poll(() => figure.locator('img').evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
+    }
+  });
+}
+
 test('calculator adds pond, net and one delivery charge, and writes the WhatsApp message', async ({ page }) => {
   await noBlockedFeed(page);
   await page.goto('/');

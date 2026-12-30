@@ -9,6 +9,22 @@ Format: `### YYYY-MM-DD — short title`, then **Decision**, **Why**, **Affects*
 
 ---
 
+### 2026-12-30 — Every town page and guide shows FishTech's own photos
+
+**Decision (Daniel asked for pictures).** Each town page and guide carries at least two photos of
+ponds FishTech built, listed with their captions in `src/lib/photos.ts`. A town without photos fails
+the build. A caption never suggests a pond is in a town where it was not built. Photos by other
+people are used only with a free licence and a credit, never copied from other sites, even though
+Daniel offered permission: the right to allow that belongs to whoever took the photo.
+
+**Why.** Buyers trust real work, and other people's pond photos would show ponds we did not build.
+Copied photos can also be taken down from Google by their owners.
+
+**Affects.** `src/lib/photos.ts`, `src/components/Photo.astro`, `src/pages/fish-farming/[town].astro`,
+`src/pages/guides/`, `e2e/site.spec.ts`.
+
+---
+
 ### 2026-12-30 — Second batch of towns, and 1,500 fish stays the planning figure
 
 **Decision (Daniel).**

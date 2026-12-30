@@ -2,7 +2,9 @@
 // Guide: how many fish a pond can hold. FishTech's own figures come from
 // src/data/feed-plan.json; published figures are sourced below.
 import Guide from '../../layouts/Guide.astro';
+import Photo from '../../components/Photo.astro';
 import { guides } from '../../lib/guides';
+import { photos } from '../../lib/photos';
 import { pondSizes, stockingPlan } from '../../lib/pricing';
 import { feed, plan } from '../../lib/site';
 import type { QA } from '../../lib/faq';
@@ -26,6 +28,8 @@ const questions: QA[] = [
 <Guide {...guide} sources={sources} questions={questions}>
   <p class="lede">For a pond 1.5 m deep, we plan on up to {perM2} young tilapia for each square metre of water. That is a full pond, and it only works with good feeding, regular water changes and plenty of oxygen.</p>
 
+  <Photo photo={photos.fish} eager />
+
   <h2>Work out your number</h2>
   <p>Multiply the pond's length by its width in metres, then multiply by {perM2}. A pond 8 m wide and 12 m long is 96 square metres, so it holds up to {n(fish(96))} fish.</p>
   <div class="table-wrap">
@@ -45,6 +49,8 @@ const questions: QA[] = [
     <li>this is your first pond.</li>
   </ul>
   <p>How far below? The Food and Agriculture Organization gives 1 to 3 tilapia for each square metre in ordinary fed ponds, where a small part of the water is changed each day. That is only 100 to 300 fish in a 10 × 10 m pond. Ponds that hold far more depend on heavy water changes and constant added air.</p>
+
+  <Photo photo={photos.finishedWide} />
 
   <h2>More fish usually means smaller fish</h2>
   <p>In pond trials in Honduras, tilapia stocked at 1 for each square metre averaged 249 g after 150 days. At 3 for each square metre they averaged 166 g. The fuller pond gave more fish by weight in total, but each fish was smaller. Ask your buyers what size they want before you decide how many to stock.</p>
