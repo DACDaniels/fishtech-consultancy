@@ -4,6 +4,12 @@ First draft from code and history, 2026-12-08. Reasons and lessons from past cha
 
 Upgrades, what was tried, and lessons. Newest at the top. Sources: the commit history and README.md. Decisions behind the site live in `blueacre-ops/docs/DECISIONS.md`.
 
+## 2026-12-30: town pages checked, second guide
+
+**What changed.** Checked the live town pages and wrote the guide on how many fish a pond can hold, with the numbers worked out from `src/data/feed-plan.json`.
+**What we found.** Our 1,500 fish in a 10 × 10 m pond is 15 per square metre. The Food and Agriculture Organization's tilapia guide gives 1 to 3 for ponds without heavy water changes and added air. The guide says so, and tells farmers who cannot change water or add air to stock fewer.
+**Lesson.** Check our own planning figures against published ones before building a page around them.
+
 ## 2026-12-21: guides and town pages ready for content
 
 **What changed.** Built the Guides list, a shared article layout and a town page template. The areas list links only to published towns. The guide list is empty and Harare, Masvingo and Chinhoyi remain drafts pending content review.

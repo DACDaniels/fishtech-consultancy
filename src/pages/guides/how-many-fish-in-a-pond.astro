@@ -1,0 +1,62 @@
+---
+// Guide: how many fish a pond can hold. FishTech's own figures come from
+// src/data/feed-plan.json; published figures are sourced below.
+import Guide from '../../layouts/Guide.astro';
+import { guides } from '../../lib/guides';
+import { pondSizes, stockingPlan } from '../../lib/pricing';
+import { feed, plan } from '../../lib/site';
+import type { QA } from '../../lib/faq';
+
+const guide = guides.find((g) => g.slug === 'how-many-fish-in-a-pond')!;
+const checked = '2026-12-30';
+const sources = [
+  { title: 'Nile tilapia, Food and Agriculture Organization (FAO) cultured species guide', url: 'https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm', checked },
+  { title: 'Aquaculture as business, Module 1 (tilapia stocking trials, Table 4), FAO', url: 'https://www.fao.org/fi/static-media/MeetingDocuments/BlueHope/secondmeeting/Aquaculture/Aquaculture%20as%20business%20Module%201.pdf', checked },
+];
+const n = (x: number) => x.toLocaleString('en-US');
+const fish = (area: number) => stockingPlan(feed, plan, area).fingerlings;
+const perM2 = plan.fingerlings_per_base_pond / plan.base_pond_m2;
+const sizes = pondSizes(feed).map((s) => ({ ...s, fish: fish(s.area) }));
+const questions: QA[] = [
+  { q: 'How many fish can I keep in a 10 × 10 m pond?', a: [`Up to ${n(fish(100))} young tilapia in a pond 1.5 m deep, if you feed them fully, change part of the water regularly and keep it full of oxygen. If you can't do that, stock fewer.`] },
+  { q: 'Does a deeper pond hold more fish?', a: ['Not by much on its own. Oxygen and clean water set the number, and most oxygen enters near the surface. Work from length and width, not depth.'] },
+  { q: 'Can I add more fish later?', a: ['Only if there is room. Small fish put in with big ones lose out at feeding time, so it is easier to harvest, then stock again.'] },
+];
+---
+<Guide {...guide} sources={sources} questions={questions}>
+  <p class="lede">For a pond 1.5 m deep, we plan on up to {perM2} young tilapia for each square metre of water. That is a full pond, and it only works with good feeding, regular water changes and plenty of oxygen.</p>
+
+  <h2>Work out your number</h2>
+  <p>Multiply the pond's length by its width in metres, then multiply by {perM2}. A pond 8 m wide and 12 m long is 96 square metres, so it holds up to {n(fish(96))} fish.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">Pond size</th><th scope="col">Area</th><th scope="col">Most fish to stock</th></tr></thead>
+      <tbody>{sizes.map((s) => <tr><th scope="row">{s.label}</th><td class="num">{n(s.area)} m²</td><td class="num">{n(s.fish)}</td></tr>)}</tbody>
+    </table>
+  </div>
+  <p>To see how much feed that many fish need, use the <a href="/start-fish-farming-zimbabwe#feeding">fish and feed planner</a>.</p>
+
+  <h2>When to stock fewer</h2>
+  <p>Fish breathe the oxygen in the water, and their waste stays in it. The more fish you keep, the faster both become a problem. Stock well below the most if:</p>
+  <ul>
+    <li>you can't change part of the water regularly, for example because your borehole is slow in the dry season</li>
+    <li>you have no aerator (a machine that adds air to the water) and no steady flow of fresh water</li>
+    <li>you can't afford full feed all the way to harvest</li>
+    <li>this is your first pond.</li>
+  </ul>
+  <p>How far below? The Food and Agriculture Organization gives 1 to 3 tilapia for each square metre in ordinary fed ponds, where a small part of the water is changed each day. That is only 100 to 300 fish in a 10 × 10 m pond. Ponds that hold far more depend on heavy water changes and constant added air.</p>
+
+  <h2>More fish usually means smaller fish</h2>
+  <p>In pond trials in Honduras, tilapia stocked at 1 for each square metre averaged 249 g after 150 days. At 3 for each square metre they averaged 166 g. The fuller pond gave more fish by weight in total, but each fish was smaller. Ask your buyers what size they want before you decide how many to stock.</p>
+
+  <h2>Signs your pond is too full</h2>
+  <ul>
+    <li>Fish gulp at the surface early in the morning. They are short of oxygen.</li>
+    <li>Fish stop growing even though you feed them.</li>
+    <li>Feed is left floating, or the water smells or turns dark.</li>
+  </ul>
+  <p>If you see fish gulping, stop feeding, run in fresh water and add air if you can. Then take some fish out. Don't reach for chemicals: we advise against them in fish ponds.</p>
+
+  <h2>Tilapia breed in the pond</h2>
+  <p>If males and females are kept together they breed, and the young ones compete for feed. In mixed ponds, young fish can make up as much as 70% of the harvest weight, so a pond you stocked correctly can still end up too full. This is why many farms keep only males. Take out small fish when you see too many of them.</p>
+</Guide>
