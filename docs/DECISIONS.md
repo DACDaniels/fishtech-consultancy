@@ -9,23 +9,24 @@ Format: `### YYYY-MM-DD — short title`, then **Decision**, **Why**, **Affects*
 
 ---
 
-### 2026-12-30 — Pages show the town and the topic, not only our ponds
+### 2026-12-30 — Every picture must match the words and be about fish farming
 
-**Decision (Daniel).** This replaces the photo part of "Every town page and guide shows FishTech's own
-photos" below, before it went live. Repeating our own ponds on every page gets boring, so:
-- **Town pages** open with a picture of that town, then its water or land, then one pond we built.
-- **Nets guide** shows the birds themselves: cormorant, kingfisher, heron and egret.
-- **How many fish guide** adds dry ground and a grown tilapia.
-- **Pictures by other people** come from Wikimedia Commons, only under licences that allow business
-  use, each with its photographer, licence and a link under the picture. Check the file's own page
-  for the place: "Darwendale.jpg" there is really Manyuchi Dam, so it was left out.
-- **No recognisable people** in borrowed pictures: a photo licence does not cover the person's consent
-  to appear in our advertising.
+**Decision (Daniel).** This replaces "Every town page and guide shows FishTech's own photos" below.
+- **Only fish farming:** ponds, fish, water, dams, boreholes, dry ground, nets and the birds that take
+  fish. No scenery, buildings, wildlife or landmarks that have nothing to do with a pond.
+- **Match the words:** each picture shows what the text beside it says. Kadoma talks about fish short
+  of oxygen in October, so it shows aerators.
+- **Sharp pictures only.** Stored at 1,800 pixels wide where the source allows.
+- **Credits go on `/photo-credits`**, linked from the footer, never under a picture.
+- **Sources:** our own photos, then Pexels (free for business use, no credit needed), then Wikimedia
+  Commons (credit needed). No recognisable faces. A caption never says a borrowed picture is our
+  pond or that town.
 
-**Why.** A visitor from Marondera should see Marondera. The aim of the site is sales.
+**Why.** Pictures that have nothing to do with the page confuse a buyer. The aim of the site is sales.
 
-**Affects.** `src/lib/photos.ts`, `src/components/Photo.astro`, `src/pages/fish-farming/[town].astro`,
-`src/pages/guides/`, `src/assets/places/`, `src/assets/wildlife/`, `e2e/site.spec.ts`.
+**Affects.** `src/lib/photos.ts`, `src/components/Photo.astro`, `src/components/Footer.astro`,
+`src/pages/photo-credits.astro`, `src/pages/fish-farming/[town].astro`, `src/pages/guides/`,
+`src/assets/farming/`, `src/assets/places/`, `src/assets/wildlife/`, `astro.config.mjs`, `e2e/site.spec.ts`.
 
 ---
 

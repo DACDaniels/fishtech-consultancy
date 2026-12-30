@@ -12,4 +12,4 @@ The website decisions live in `docs/DECISIONS.md`. Business decisions live in `b
 | Second guide: how many fish can I keep in my pond | Free | Live 2026-12-30 |
 | Third guide: using borehole water for a fish pond (testing pH and salt), since most clients use boreholes | Free | Idea 2026-12-30 |
 | Take 5 photos and one short video on every job, with the town noted, for that town's page and WhatsApp | Free | Idea 2026-12-30 |
-| Pictures of the town, its water and our ponds on every town page; the birds on the nets guide | Free | Built 2026-12-30 |
+| Fish farming pictures that match the words on every town page and guide | Free | Built 2026-12-30 |

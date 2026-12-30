@@ -1,0 +1,23 @@
+---
+// The credits that some photo licences ask for, kept here and out of the buyer's way.
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { credited } from '../lib/photos';
+---
+<Base title="Photo credits | FishTech" description="Who took the photos on fishtech.co.zw that are not our own.">
+  <PageHero title="Photo credits" crumb="Photo credits">
+    <p class="lede">The photos of our ponds are our own. These were taken by other people, who let anyone use them. We cropped them to fit.</p>
+  </PageHero>
+  <div class="wrap prose credits">
+    <ul>
+      {credited.map(({ alt, credit }) => credit && (
+        <li>{alt}: <a href={credit.source}>photo by {credit.by}</a>, licence <a href={credit.licenceUrl} rel="license">{credit.licence}</a></li>
+      ))}
+    </ul>
+    <p>Other farming photos are from <a href="https://www.pexels.com">Pexels</a>.</p>
+  </div>
+</Base>
+
+<style>
+  .credits { padding-bottom: 6rem; }
+</style>

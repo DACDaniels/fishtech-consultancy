@@ -14,21 +14,10 @@ const { photo, wide = false, eager = false } = Astro.props;
       loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'}
     />
   </div>
-  <figcaption>
-    {photo.caption}
-    {photo.credit && (
-      <small class="credit">
-        Photo: <a href={photo.credit.source} rel="noopener">{photo.credit.by}</a>,{' '}
-        {photo.credit.licenceUrl
-          ? <a href={photo.credit.licenceUrl} rel="license noopener">{photo.credit.licence}</a>
-          : photo.credit.licence}, cropped
-      </small>
-    )}
-  </figcaption>
+  <figcaption>{photo.caption}</figcaption>
 </figure>
 
 <style>
-  .credit { display: block; opacity: 0.75; font-size: 0.8em; }
   .photo { aspect-ratio: 4 / 3; }
   .wide .photo { aspect-ratio: 21 / 9; }
   @media (max-width: 860px) { .wide .photo { aspect-ratio: 4 / 3; } }
