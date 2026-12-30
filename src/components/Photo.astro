@@ -1,0 +1,24 @@
+---
+import { Picture } from 'astro:assets';
+import type { PagePhoto } from '../lib/photos';
+
+interface Props { photo: PagePhoto; wide?: boolean; eager?: boolean }
+const { photo, wide = false, eager = false } = Astro.props;
+---
+<figure class:list={{ wide }}>
+  <div class="photo">
+    <Picture
+      src={photo.src} alt={photo.alt} formats={['avif', 'webp']}
+      widths={wide ? [600, 1000, 1600] : [480, 800, 1200]}
+      sizes={wide ? '(max-width: 1240px) 100vw, 1200px' : '(max-width: 860px) 100vw, 640px'}
+      loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'}
+    />
+  </div>
+  <figcaption>{photo.caption}</figcaption>
+</figure>
+
+<style>
+  .photo { aspect-ratio: 4 / 3; }
+  .wide .photo { aspect-ratio: 21 / 9; }
+  @media (max-width: 860px) { .wide .photo { aspect-ratio: 4 / 3; } }
+</style>

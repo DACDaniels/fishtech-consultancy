@@ -4,6 +4,12 @@ First draft from code and history, 2026-12-08. Reasons and lessons from past cha
 
 Upgrades, what was tried, and lessons. Newest at the top. Sources: the commit history and README.md. Decisions behind the site live in `blueacre-ops/docs/DECISIONS.md`.
 
+## 2026-12-30: photos on every town page and guide
+
+**What changed.** The town pages and guides were text only. Each now shows at least two of FishTech's own pond photos.
+**What we tried.** Wikimedia Commons, for free-to-use pictures of each town. It has almost nothing for these towns and refused downloads from the cloud machine.
+**Lesson.** Our own job photos are the best source. Taking a few on every job, with the town noted, gives each town page its own real picture.
+
 ## 2026-12-30: second batch of towns
 
 **What changed.** Google had indexed the first towns within nine days, so five more were researched: Marondera, Murehwa, Karoi, Norton and Kadoma.
