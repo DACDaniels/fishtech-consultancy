@@ -9,6 +9,26 @@ Format: `### YYYY-MM-DD — short title`, then **Decision**, **Why**, **Affects*
 
 ---
 
+### 2026-12-30 — Pages show the town and the topic, not only our ponds
+
+**Decision (Daniel).** This replaces the photo part of "Every town page and guide shows FishTech's own
+photos" below, before it went live. Repeating our own ponds on every page gets boring, so:
+- **Town pages** open with a picture of that town, then its water or land, then one pond we built.
+- **Nets guide** shows the birds themselves: cormorant, kingfisher, heron and egret.
+- **How many fish guide** adds dry ground and a grown tilapia.
+- **Pictures by other people** come from Wikimedia Commons, only under licences that allow business
+  use, each with its photographer, licence and a link under the picture. Check the file's own page
+  for the place: "Darwendale.jpg" there is really Manyuchi Dam, so it was left out.
+- **No recognisable people** in borrowed pictures: a photo licence does not cover the person's consent
+  to appear in our advertising.
+
+**Why.** A visitor from Marondera should see Marondera. The aim of the site is sales.
+
+**Affects.** `src/lib/photos.ts`, `src/components/Photo.astro`, `src/pages/fish-farming/[town].astro`,
+`src/pages/guides/`, `src/assets/places/`, `src/assets/wildlife/`, `e2e/site.spec.ts`.
+
+---
+
 ### 2026-12-30 — Every town page and guide shows FishTech's own photos
 
 **Decision (Daniel asked for pictures).** Each town page and guide carries at least two photos of

@@ -4,7 +4,7 @@ import Guide from '../../layouts/Guide.astro';
 import Photo from '../../components/Photo.astro';
 import Price from '../../components/Price.astro';
 import { guides } from '../../lib/guides';
-import { photos } from '../../lib/photos';
+import { photos, wildlife } from '../../lib/photos';
 import { sizeLabel } from '../../lib/pricing';
 import { feed } from '../../lib/site';
 import type { QA } from '../../lib/faq';
@@ -29,6 +29,14 @@ const questions: QA[] = [
 
   <h2>Do you need a net?</h2>
   <p>Herons, cormorants, kingfishers and egrets all hunt in fish ponds, and young fish (fingerlings) are their easiest meal. Cormorants are especially hard on young tilapia, and herons also wound bigger fish they cannot swallow. Wounded fish get stressed and fall sick, so the loss is bigger than the fish that are taken.</p>
+
+  <h3>The birds to watch for</h3>
+  <div class="birds">
+    <Photo photo={wildlife.cormorant} />
+    <Photo photo={wildlife.kingfisher} />
+    <Photo photo={wildlife.heron} />
+    <Photo photo={wildlife.egret} />
+  </div>
 
   <h2>Signs you are losing fish</h2>
   <ul>
@@ -68,3 +76,8 @@ const questions: QA[] = [
     <li>Leaving bush right up to the pond, where snakes, frogs and thieves can hide.</li>
   </ul>
 </Guide>
+
+<style>
+  .birds { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1.25rem; }
+  .birds :global(figure) { margin: 0; }
+</style>

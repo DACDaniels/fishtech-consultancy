@@ -4,7 +4,7 @@
 import Guide from '../../layouts/Guide.astro';
 import Photo from '../../components/Photo.astro';
 import { guides } from '../../lib/guides';
-import { photos } from '../../lib/photos';
+import { photos, places, wildlife } from '../../lib/photos';
 import { pondSizes, stockingPlan } from '../../lib/pricing';
 import { feed, plan } from '../../lib/site';
 import type { QA } from '../../lib/faq';
@@ -50,7 +50,7 @@ const questions: QA[] = [
   </ul>
   <p>How far below? The Food and Agriculture Organization gives 1 to 3 tilapia for each square metre in ordinary fed ponds, where a small part of the water is changed each day. That is only 100 to 300 fish in a 10 × 10 m pond. Ponds that hold far more depend on heavy water changes and constant added air.</p>
 
-  <Photo photo={photos.finishedWide} />
+  <Photo photo={places.dryGround} />
 
   <h2>More fish usually means smaller fish</h2>
   <p>In pond trials in Honduras, tilapia stocked at 1 for each square metre averaged 249 g after 150 days. At 3 for each square metre they averaged 166 g. The fuller pond gave more fish by weight in total, but each fish was smaller. Ask your buyers what size they want before you decide how many to stock.</p>
@@ -64,5 +64,6 @@ const questions: QA[] = [
   <p>If you see fish gulping, stop feeding, run in fresh water and add air if you can. Then take some fish out. Don't reach for chemicals: we advise against them in fish ponds.</p>
 
   <h2>Tilapia breed in the pond</h2>
+  <Photo photo={wildlife.tilapia} />
   <p>If males and females are kept together they breed, and the young ones compete for feed. In mixed ponds, young fish can make up as much as 70% of the harvest weight, so a pond you stocked correctly can still end up too full. This is why many farms keep only males. Take out small fish when you see too many of them.</p>
 </Guide>
