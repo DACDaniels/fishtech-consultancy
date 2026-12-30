@@ -1,7 +1,7 @@
 <!-- status-header -->
-Status: Live at www.fishtech.co.zw. First guide (bird and predator nets) and town pages (Harare, Masvingo, Chinhoyi) live since 2026-12-21. Second guide (how many fish in a pond) live since 2026-12-30
+Status: Live at www.fishtech.co.zw. First guide (bird and predator nets) and town pages (Harare, Masvingo, Chinhoyi) live since 2026-12-21; five more towns since 2026-12-30. Second guide (how many fish in a pond) live since 2026-12-30
 Priority: Occasional
-Next step: Daniel checks the preview of five more towns (Marondera, Murehwa, Karoi, Norton, Kadoma); once live, request Google indexing
+Next step: Watch views and WhatsApp leads by page for the eight towns, then choose a third batch
 Money: None recorded here; sales and income are tracked in blueacre-ops
 Blockers: None
 Last updated: 2026-12-30
@@ -44,7 +44,7 @@ People in Zimbabwe who want to start or grow fish farming: pond buyers, fingerli
 - Second guide, how many fish a pond can hold, approved by Daniel and published 2026-12-30.
 
 ## Next steps
-First batch is live (2026-12-21) and indexed (2026-12-30). Second batch of five towns: publish after Daniel's check, request indexing, then watch views and WhatsApp leads by page before choosing a third.
+First batch is live (2026-12-21) and indexed (2026-12-30). Second batch of five towns (Marondera, Murehwa, Karoi, Norton, Kadoma) published 2026-12-30. Watch views and WhatsApp leads by page before choosing a third.
 
 ## Key files
 PROJECT.md (this), JOURNEY.md (what was tried and lessons), IDEAS.md (ideas, Free or Paid). README.md (how prices, search and tests work), docs/MOTION.md (the motion system).
