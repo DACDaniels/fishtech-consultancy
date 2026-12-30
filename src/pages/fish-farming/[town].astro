@@ -28,9 +28,9 @@ export function getStaticPaths() {
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 const { town, bandIndex, others } = Astro.props;
 const { name, slug, km } = town;
-const pair = townPhotos[name];
-if (!pair) throw new Error(`${name}: add two photos in src/lib/photos.ts`);
-const [top, second] = pair;
+const pictures = townPhotos[name];
+if (!pictures) throw new Error(`${name}: add its photos in src/lib/photos.ts`);
+const { top, local, pond } = pictures;
 const areas = { label: 'Areas we cover', href: '/areas-we-cover' };
 const breadcrumbs = {
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
@@ -44,7 +44,7 @@ const service = {
   '@context': 'https://schema.org', '@type': 'Service',
   serviceType: 'Fish pond construction',
   areaServed: { '@type': 'City', name },
-  image: SITE + top.src.src,
+  image: SITE + pond.src.src,
   provider: { '@id': `${SITE}/#fishtech` },
 };
 ---
@@ -69,6 +69,7 @@ const service = {
       <h2>Water for your pond</h2>
       <p>Most fish farmers fill their ponds from their own borehole, and that works well. Have the water tested before you stock: its pH (how acidic it is) and its salt level both need to suit fish. Our optional site visit includes a water test, pH included.</p>
       <p><strong>Dams and rivers nearby.</strong> {town.water}</p>
+      <Photo photo={local} />
 
       <h2>Which fish do well</h2>
       <p>{town.best_fish}</p>
@@ -97,7 +98,7 @@ const service = {
         <h2>Local note</h2>
         <p>{town.local_note}</p>
       </aside>
-      <Photo photo={second} />
+      <Photo photo={pond} />
       <h2>Get a price</h2>
       <div class="btn-row">
         <WaButton tag={`town-${slug}`} message={`Hi FishTech, I'm near ${name} and would like a price for a fish pond.`} />

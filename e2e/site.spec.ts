@@ -110,11 +110,11 @@ for (const { name, path } of published) {
 }
 
 for (const path of [...published.map((town) => town.path), ...guides.map((guide) => `/guides/${guide.slug}`)]) {
-  test(`${path}: shows our photos, each described and captioned`, async ({ page }) => {
+  test(`${path}: shows its photos, each described and captioned`, async ({ page }) => {
     await noBlockedFeed(page);
     await page.goto(path);
     const figures = page.locator('main figure');
-    expect(await figures.count()).toBeGreaterThanOrEqual(2);
+    expect(await figures.count()).toBeGreaterThanOrEqual(3);
     for (const figure of await figures.all()) {
       await expect(figure.locator('img')).toHaveAttribute('alt', /\S{3,}/);
       await expect(figure.locator('figcaption')).not.toBeEmpty();

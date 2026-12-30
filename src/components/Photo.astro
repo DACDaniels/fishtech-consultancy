@@ -8,16 +8,27 @@ const { photo, wide = false, eager = false } = Astro.props;
 <figure class:list={{ wide }}>
   <div class="photo">
     <Picture
-      src={photo.src} alt={photo.alt} formats={['avif', 'webp']}
+      src={photo.src} alt={photo.alt} formats={['avif', 'webp']} fallbackFormat="jpg"
       widths={wide ? [600, 1000, 1600] : [480, 800, 1200]}
       sizes={wide ? '(max-width: 1240px) 100vw, 1200px' : '(max-width: 860px) 100vw, 640px'}
       loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'}
     />
   </div>
-  <figcaption>{photo.caption}</figcaption>
+  <figcaption>
+    {photo.caption}
+    {photo.credit && (
+      <small class="credit">
+        Photo: <a href={photo.credit.source} rel="noopener">{photo.credit.by}</a>,{' '}
+        {photo.credit.licenceUrl
+          ? <a href={photo.credit.licenceUrl} rel="license noopener">{photo.credit.licence}</a>
+          : photo.credit.licence}, cropped
+      </small>
+    )}
+  </figcaption>
 </figure>
 
 <style>
+  .credit { display: block; opacity: 0.75; font-size: 0.8em; }
   .photo { aspect-ratio: 4 / 3; }
   .wide .photo { aspect-ratio: 21 / 9; }
   @media (max-width: 860px) { .wide .photo { aspect-ratio: 4 / 3; } }
