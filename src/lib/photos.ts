@@ -1,7 +1,8 @@
 // Photos used across the site, in two groups. `photos` are FishTech's own ponds: a caption says
 // where one was taken only when we know, so no page suggests a pond is somewhere it is not.
-// `places` and `wildlife` show the towns and the birds. They come from Wikimedia Commons under
-// free licences that allow business use, cropped to fit, and each one carries its credit.
+// The rest are other people's, used only where the picture matches the words beside it: fish, water
+// and farming. `places` and `wildlife` come from Wikimedia Commons under free licences that allow
+// business use and ask for a credit, which the /photo-credits page gives.
 import type { ImageMetadata } from 'astro';
 import nets from '../assets/projects/pond-construction-nyatsime-1.webp';
 import netsTall from '../assets/projects/pond-construction-nyatsime-2.webp';
@@ -17,43 +18,39 @@ import february from '../assets/photos/pond-february.jpg';
 import filled from '../assets/photos/pond-filled-farm.jpg';
 import fish from '../assets/photos/fingerlings-under-net-1.jpg';
 import fishNet from '../assets/photos/fingerlings-under-net-2.jpg';
-import harareJacaranda from '../assets/places/harare-jacaranda.webp';
-import masvingoGreatZimbabwe from '../assets/places/masvingo-great-zimbabwe.webp';
-import chinhoyiSleepingPool from '../assets/places/chinhoyi-sleeping-pool.webp';
-import maronderaSable from '../assets/places/marondera-sable.webp';
-import murehwaFarms from '../assets/places/murehwa-farms.webp';
-import karoiHomestead from '../assets/places/karoi-homestead.webp';
-import nortonLakeChivero from '../assets/places/norton-lake-chivero.webp';
-import kadomaTownHall from '../assets/places/kadoma-town-hall.webp';
 import harareLakeChivero from '../assets/places/harare-lake-chivero.webp';
 import masvingoLakeMutirikwi from '../assets/places/masvingo-lake-mutirikwi.webp';
-import chinhoyiCaves from '../assets/places/chinhoyi-caves.webp';
-import maronderaRockAgama from '../assets/places/marondera-rock-agama.webp';
-import murehwaRockPaintings from '../assets/places/murehwa-rock-paintings.webp';
-import karoiRiverBridge from '../assets/places/karoi-river-bridge.webp';
-import kadomaSunset from '../assets/places/kadoma-sunset.webp';
 import dryGround from '../assets/places/dry-ground.webp';
-import fishEagleLakeChivero from '../assets/wildlife/fish-eagle-lake-chivero.webp';
 import reedCormorant from '../assets/wildlife/reed-cormorant.webp';
 import piedKingfisher from '../assets/wildlife/pied-kingfisher.webp';
 import greyHeron from '../assets/wildlife/grey-heron.webp';
 import littleEgret from '../assets/wildlife/little-egret.webp';
 import nileTilapia from '../assets/wildlife/nile-tilapia.webp';
+import reservoirLined from '../assets/farming/reservoir-lined.webp';
+import pondsFromAbove from '../assets/farming/fish-ponds-from-above.webp';
+import tilapiaInPond from '../assets/farming/tilapia-in-pond.webp';
+import harvestBowl from '../assets/farming/tilapia-harvest-bowl.webp';
+import cages from '../assets/farming/fish-cages-on-lake.webp';
+import freshTilapia from '../assets/farming/tilapia-fresh.webp';
+import aerators from '../assets/farming/pond-aerators.webp';
+import rain from '../assets/farming/rain-on-water.webp';
+import handPump from '../assets/farming/hand-pump.webp';
+import greenWater from '../assets/farming/tilapia-green-water.webp';
+import pumpedWater from '../assets/farming/pumped-water.webp';
+import crackedGround from '../assets/farming/cracked-ground.webp';
 
-export interface Credit { by: string; licence: string; licenceUrl?: string; source: string }
+export interface Credit { by: string; licence: string; licenceUrl: string; source: string }
 export interface PagePhoto { src: ImageMetadata; alt: string; caption: string; credit?: Credit }
 
 const licences = {
-  'CC BY 2.0': 'by/2.0', 'CC BY 3.0': 'by/3.0', 'CC BY 4.0': 'by/4.0',
+  'CC BY 4.0': 'by/4.0',
   'CC BY-SA 2.0': 'by-sa/2.0', 'CC BY-SA 3.0': 'by-sa/3.0', 'CC BY-SA 4.0': 'by-sa/4.0',
-  CC0: '', 'public domain': '',
 };
 /** The credit for a Wikimedia Commons file, named exactly as it is there. */
 function commons(file: string, by: string, licence: keyof typeof licences): Credit {
-  const path = licences[licence];
   return {
     by, licence,
-    licenceUrl: path ? `https://creativecommons.org/licenses/${path}/` : undefined,
+    licenceUrl: `https://creativecommons.org/licenses/${licences[licence]}/`,
     source: `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(file.replaceAll(' ', '_'))}`,
   };
 }
@@ -75,67 +72,15 @@ export const photos = {
   fishNet: { src: fishNet, alt: 'Net squares over green pond water with young tilapia below', caption: 'The net sits above the water, with young tilapia below, February 2026.' },
 } satisfies Record<string, PagePhoto>;
 
-/** The towns themselves. */
+/** Real water near the towns, and dry ground. */
 export const places = {
-  harareJacaranda: {
-    src: harareJacaranda, alt: 'A jacaranda tree in purple flower beside tall buildings in Harare', caption: 'Jacaranda season in Harare.',
-    credit: commons('Harare - Harare3497.jpg', 'lumoplank', 'CC0'),
-  },
   harareLakeChivero: {
     src: harareLakeChivero, alt: 'Clouds reflected in the still water of Lake Chivero, with trees on the far bank', caption: 'Lake Chivero, south-west of Harare.',
     credit: commons('COSV - Zimbabwe 2011 - Lake Chivero.jpg', 'COSV', 'CC BY-SA 3.0'),
   },
-  masvingoGreatZimbabwe: {
-    src: masvingoGreatZimbabwe, alt: 'The stone walls of the Great Zimbabwe Hill Complex on top of a granite cliff', caption: 'The Hill Complex at Great Zimbabwe, near Masvingo.',
-    credit: commons('The Great Zimbabwe Hill Complex.jpg', 'Andrew Moore', 'CC BY-SA 2.0'),
-  },
   masvingoLakeMutirikwi: {
     src: masvingoLakeMutirikwi, alt: 'Blue water of Lake Mutirikwi below rocky green hills', caption: 'Lake Mutirikwi (Kyle Dam), where the town gets its water.',
     credit: commons('Lake Kyle.jpg', 'MaiTynoe', 'CC BY-SA 4.0'),
-  },
-  chinhoyiSleepingPool: {
-    src: chinhoyiSleepingPool, alt: 'Deep blue water of the Sleeping Pool seen from inside the Chinhoyi Caves', caption: 'The Sleeping Pool at the Chinhoyi Caves.',
-    credit: commons('Sleeping Pool, Chinhoyi caves, Zimbabwe.JPG', 'Suesen', 'CC BY-SA 3.0'),
-  },
-  chinhoyiCaves: {
-    src: chinhoyiCaves, alt: 'The mouth of a cave in a red rock wall, surrounded by green trees', caption: 'The way into the Chinhoyi Caves, in the green of January.',
-    credit: commons('Chinhoyi caves, Zimbabwe.JPG', 'Suesen', 'CC BY-SA 3.0'),
-  },
-  maronderaSable: {
-    src: maronderaSable, alt: 'Three sable antelope on a grassy rise, looking at the camera', caption: 'Sable antelope just outside Marondera.',
-    credit: commons('Hippotragus niger niger 28387901.jpg', 'i_c_riddell', 'CC BY 4.0'),
-  },
-  maronderaRockAgama: {
-    src: maronderaRockAgama, alt: 'A lizard with a blue head and orange back on granite rock', caption: 'A rock agama on the granite at Gosho Park, Marondera.',
-    credit: commons('Agama kirkii, Gosho Park, Marondera, Zimbabwe imported from iNaturalist photo 339669017.jpg', 'i_c_riddell', 'CC BY 4.0'),
-  },
-  murehwaFarms: {
-    src: murehwaFarms, alt: 'Thatched homes, cattle and ploughed fields below a granite hill', caption: 'Farms in the Murehwa area, photographed in 1983.',
-    credit: commons('Shona farms Zimbabwe.jpg', 'Ulamm', 'public domain'),
-  },
-  murehwaRockPaintings: {
-    src: murehwaRockPaintings, alt: 'Ancient rock paintings of a rhino, elephants and people on a granite wall', caption: 'Ancient rock paintings near Murehwa.',
-    credit: commons('Murewa rock paintings (23).jpg', 'Fanny Schertzer', 'CC BY 3.0'),
-  },
-  karoiHomestead: {
-    src: karoiHomestead, alt: 'A round brick kitchen with a thatched roof under green trees', caption: 'A homestead at Nyamutora, Karoi.',
-    credit: commons('Nyamutora.jpg', 'TJ Maposhere', 'CC BY-SA 4.0'),
-  },
-  karoiRiverBridge: {
-    src: karoiRiverBridge, alt: 'A narrow low bridge crossing a river between green bushes', caption: 'A bridge over the Karoi River in the rainy season.',
-    credit: commons('IMG-20200102-WA0003.jpg', 'NATERUEMAC', 'CC BY-SA 4.0'),
-  },
-  nortonLakeChivero: {
-    src: nortonLakeChivero, alt: 'Trees on the grassy north bank of Lake Chivero, with blue water behind', caption: 'Lake Chivero from its north bank, close to Norton.',
-    credit: commons('Lake Chivero.JPG', 'Gyron', 'public domain'),
-  },
-  kadomaTownHall: {
-    src: kadomaTownHall, alt: 'The white clock tower and red roof of Kadoma Town Hall among trees', caption: 'Kadoma Town Hall.',
-    credit: commons('Kadoma Townhall.JPG', 'Lindeiner', 'CC BY-SA 4.0'),
-  },
-  kadomaSunset: {
-    src: kadomaSunset, alt: 'An orange sunset behind a banana tree and rooftops in Kadoma', caption: 'Sunset over Kadoma.',
-    credit: commons('Sunset in Kadoma Zimbabwe.jpg', 'Deon mac', 'CC BY-SA 4.0'),
   },
   dryGround: {
     src: dryGround, alt: 'Dry ground split by deep cracks', caption: 'Dry ground. If your water runs low in the dry months, stock fewer fish.',
@@ -145,10 +90,6 @@ export const places = {
 
 /** The birds that take pond fish, and the fish. */
 export const wildlife = {
-  fishEagle: {
-    src: fishEagleLakeChivero, alt: 'An African fish eagle perched in a bare tree', caption: 'An African fish eagle at Lake Chivero, close to Norton. Big water brings fish-eating birds, so net your pond.',
-    credit: commons('African fish eagle, Haliaeetus vocifer, at Lake Chivero, Harare, Zimbabwe (21746354010).jpg', 'Derek Keats', 'CC BY 2.0'),
-  },
   cormorant: {
     src: reedCormorant, alt: 'A black reed cormorant drying its wings beside water', caption: 'Reed cormorant. It dives and chases fish under the water.',
     credit: commons('Reed Cormorant RWD4.jpg', 'DickDaniels (theworldbirds.org)', 'CC BY-SA 3.0'),
@@ -171,14 +112,34 @@ export const wildlife = {
   },
 } satisfies Record<string, PagePhoto>;
 
-/** Each town page: the town at the top, its water or land further down, then a pond we built. */
+/** Water, ponds and fish, to match what a page says. From Pexels: free for business use, no credit
+ * needed. They are not our ponds and not the town, so a caption never says they are. */
+export const farming = {
+  reservoirLined: { src: reservoirLined, alt: 'A large lined reservoir full of dark water, seen from above, with fields around it', caption: 'A liner keeps water in the ground through a long dry season, big pond or small.' },
+  pondsFromAbove: { src: pondsFromAbove, alt: 'Rows of rectangular fish ponds seen from above', caption: 'What a full fish farm looks like from above: rows of ponds, each with its own water.' },
+  tilapiaInPond: { src: tilapiaInPond, alt: 'Tilapia swimming near the surface of a green pond', caption: 'Tilapia near the surface of a green pond.' },
+  harvestBowl: { src: harvestBowl, alt: 'A metal bowl full of freshly caught fish on grass', caption: 'Fresh fish, ready to sell or cook.' },
+  cages: { src: cages, alt: 'Round fish cages floating on a green lake with hills behind', caption: 'Fish cages on a lake. Tilapia are raised this way too, but a pond on your own land is simpler to start with.' },
+  freshTilapia: { src: freshTilapia, alt: 'Freshly caught tilapia close up', caption: 'Freshly caught tilapia, the fish we recommend for Norton.' },
+  aerators: { src: aerators, alt: 'A row of aerators splashing water across a fish pond', caption: 'Aerators splash air into the water. In the hottest weeks that keeps fish breathing.' },
+  rain: { src: rain, alt: 'Raindrops falling on green water', caption: 'Good summer rain helps keep a pond full.' },
+  handPump: { src: handPump, alt: 'A hand pump beside a green field at sunset', caption: 'Find out how much water your borehole gives before you dig a pond.' },
+  greenWater: { src: greenWater, alt: 'Fish swimming in green pond water, seen from above', caption: 'Fish in green pond water. The green is tiny plants, which tilapia eat.' },
+  pumpedWater: { src: pumpedWater, alt: 'Clean water pouring from a pipe beside green crops', caption: 'Pumped water. Have it tested before it goes into your pond.' },
+  crackedGround: { src: crackedGround, alt: 'Dry ground covered in deep cracks', caption: 'Dry ground. Make sure your borehole lasts from July to October.' },
+} satisfies Record<string, PagePhoto>;
+
+/** Each town page: `top` and `local` match what that page says about water and fish, then a pond we built. */
 export const townPhotos: Record<string, { top: PagePhoto; local: PagePhoto; pond: PagePhoto }> = {
-  Harare: { top: places.harareJacaranda, local: places.harareLakeChivero, pond: photos.nets },
-  Masvingo: { top: places.masvingoGreatZimbabwe, local: places.masvingoLakeMutirikwi, pond: photos.february },
-  Chinhoyi: { top: places.chinhoyiSleepingPool, local: places.chinhoyiCaves, pond: photos.filled },
-  Marondera: { top: places.maronderaSable, local: places.maronderaRockAgama, pond: photos.linerCrew },
-  Murehwa: { top: places.murehwaFarms, local: places.murehwaRockPaintings, pond: photos.crew },
-  Karoi: { top: places.karoiHomestead, local: places.karoiRiverBridge, pond: photos.finished },
-  Norton: { top: places.nortonLakeChivero, local: wildlife.fishEagle, pond: photos.netsClose },
-  Kadoma: { top: places.kadomaTownHall, local: places.kadomaSunset, pond: photos.linerSunset },
+  Harare: { top: photos.linerLaid, local: places.harareLakeChivero, pond: photos.nets },
+  Masvingo: { top: farming.reservoirLined, local: places.masvingoLakeMutirikwi, pond: photos.february },
+  Chinhoyi: { top: farming.pondsFromAbove, local: farming.rain, pond: photos.filled },
+  Marondera: { top: farming.tilapiaInPond, local: photos.linerCrew, pond: photos.finishedWide },
+  Murehwa: { top: farming.harvestBowl, local: farming.handPump, pond: photos.crew },
+  Karoi: { top: farming.cages, local: farming.greenWater, pond: photos.finished },
+  Norton: { top: farming.freshTilapia, local: farming.pumpedWater, pond: photos.netsClose },
+  Kadoma: { top: farming.aerators, local: farming.crackedGround, pond: photos.linerSunset },
 };
+
+/** Pictures whose licence asks for a credit. The credits page lists them. */
+export const credited = [...Object.values(places), ...Object.values(wildlife)];

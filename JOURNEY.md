@@ -6,9 +6,9 @@ Upgrades, what was tried, and lessons. Newest at the top. Sources: the commit hi
 
 ## 2026-12-30: photos on every town page and guide
 
-**What changed.** The town pages and guides were text only. The first try used only FishTech's own pond photos, and Daniel found them repetitive. Now each town page shows the town, its water or land, and one of our ponds, and the nets guide shows the birds that take fish.
-**What we tried.** A quick look at Wikimedia Commons (a free photo library) seemed to show almost nothing for these towns. Searching properly, by place, category and map position, found good pictures for all eight. It refuses downloads from the cloud machine, so they were saved through Daniel's Chrome.
-**Lesson.** Search properly before saying there is nothing. Our own job photos still sell best: a few from every job, with the town noted, would put a real local pond on each town page.
+**What changed.** The town pages and guides were text only. Each now has at least three pictures about fish farming: ponds, fish, water, and the birds that take fish.
+**What we tried.** First, only our own ponds: repetitive. Then landmarks and wildlife from each town: unrelated to fish farming, so they confused more than they sold. What worked was picking a picture for what each paragraph says.
+**Lesson.** Choose a picture by the words beside it, not by the place name. Our own job photos still sell best, so take a few on every job.
 
 ## 2026-12-30: second batch of towns
 

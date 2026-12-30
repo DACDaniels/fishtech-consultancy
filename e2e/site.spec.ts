@@ -15,7 +15,7 @@ const PUBLIC_PAGES = [
   ...published.map((town) => town.path),
   ...guides.map((guide) => `/guides/${guide.slug}`),
 ];
-const PAGES = [...PUBLIC_PAGES, '/404'];
+const PAGES = [...PUBLIC_PAGES, '/photo-credits', '/404'];
 const price = (size: string, micron: number) => feed.ponds.prices.find((p: any) => p.size === size && p.micron === micron).price;
 const net = (size: string) => feed.bird_nets.find((n: any) => n.size === size).price;
 const band = (km: number) => feed.delivery.bands.find((b: any) => b.to_km === null || km <= b.to_km).price;
@@ -225,6 +225,14 @@ for (const path of PUBLIC_PAGES) {
     expect(ld).not.toMatch(/https:\/\/fishtech\.co\.zw/);
   });
 }
+
+test('photo credits have their own page, linked from the footer', async ({ page }) => {
+  await noBlockedFeed(page);
+  await page.goto('/guides/bird-nets-for-fish-ponds');
+  await expect(page.locator('main figcaption a')).toHaveCount(0);
+  await page.locator('footer a[href="/photo-credits"]').click();
+  await expect(page.locator('main a[rel="license"]').first()).toBeVisible();
+});
 
 test('robots.txt points at the real sitemap, and the sitemap uses the public address', async ({ request }) => {
   const robots = await (await request.get('/robots.txt')).text();
