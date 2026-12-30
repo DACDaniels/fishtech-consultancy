@@ -9,6 +9,23 @@ Format: `### YYYY-MM-DD — short title`, then **Decision**, **Why**, **Affects*
 
 ---
 
+### 2026-12-30 — Second batch of towns, and 1,500 fish stays the planning figure
+
+**Decision (Daniel).**
+- **Five more towns:** Marondera, Murehwa, Karoi, Norton and Kadoma, checked on a preview before going live.
+- **1,500 fish in a 10 × 10 m pond stays** as the figure across the site and the WhatsApp assistant.
+  Recommending water changes and added air is enough. The warning to stock fewer without them stays
+  in the guide only; it is not added to the start-fish-farming page or the assistant's notes.
+
+**Why.** Search Console on 2026-12-30 showed the first three towns and the nets guide indexed, which
+was the condition for more towns. These five are on the Marondera side and in Mashonaland West, where
+clients have come from. Macheke has clients too, but its facts would mostly repeat Murehwa's and
+Marondera's, and Google punishes near-copies.
+
+**Affects.** `src/data/towns.json`.
+
+---
+
 ### 2026-12-21 — No person named on the site; boreholes on every town page; Harare published
 
 **Decision (Daniel, reviewing the preview).**

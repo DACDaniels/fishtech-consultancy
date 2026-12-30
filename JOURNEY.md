@@ -4,6 +4,12 @@ First draft from code and history, 2026-12-08. Reasons and lessons from past cha
 
 Upgrades, what was tried, and lessons. Newest at the top. Sources: the commit history and README.md. Decisions behind the site live in `blueacre-ops/docs/DECISIONS.md`.
 
+## 2026-12-30: second batch of towns
+
+**What changed.** Google had indexed the first towns within nine days, so five more were researched: Marondera, Murehwa, Karoi, Norton and Kadoma.
+**What worked.** The Food and Nutrition Council publishes a profile for each district with dams, boreholes, soils and fish pond counts. One document gives most of the facts that make a page different from the next.
+**Lesson.** Choose towns by whether they have their own facts, not only by where clients are.
+
 ## 2026-12-30: town pages checked, second guide
 
 **What changed.** Checked the live town pages and wrote the guide on how many fish a pond can hold, with the numbers worked out from `src/data/feed-plan.json`.

@@ -1,7 +1,7 @@
 <!-- status-header -->
 Status: Live at www.fishtech.co.zw. First guide (bird and predator nets) and town pages (Harare, Masvingo, Chinhoyi) live since 2026-12-21. Second guide (how many fish in a pond) live since 2026-12-30
 Priority: Occasional
-Next step: Watch Google Search Console; once the first pages are indexed, add the next batch of 5 to 10 towns (Marondera side and Mashonaland West first)
+Next step: Daniel checks the preview of five more towns (Marondera, Murehwa, Karoi, Norton, Kadoma); once live, request Google indexing
 Money: None recorded here; sales and income are tracked in blueacre-ops
 Blockers: None
 Last updated: 2026-12-30
@@ -40,11 +40,11 @@ People in Zimbabwe who want to start or grow fish farming: pond buyers, fingerli
 - Live at https://www.fishtech.co.zw (checked 2026-12-08).
 - Connected to the Command Centre hub on 2026-12-08.
 - Guides section and town pages went live on 2026-12-21: the nets guide, Harare, Masvingo and Chinhoyi.
-- Checked 2026-12-30: all four pages load, are in the sitemap and are open to Google. Visitors since 21 December (Vercel): Harare 8, nets guide 4, Chinhoyi 3, Masvingo 3. Google indexing itself still has to be read in Search Console.
+- Checked 2026-12-30: all four pages load, are in the sitemap and are open to Google. Visitors since 21 December (Vercel): Harare 8, nets guide 4, Chinhoyi 3, Masvingo 3. Search Console the same day: all 10 known pages indexed, none rejected.
 - Second guide, how many fish a pond can hold, approved by Daniel and published 2026-12-30.
 
 ## Next steps
-First batch is live (2026-12-21); indexing requested in Google Search Console. Next batch of 5 to 10 towns only once Search Console shows the first pages indexed. If nothing is indexed by about 18 January 2027, stop and find out why.
+First batch is live (2026-12-21) and indexed (2026-12-30). Second batch of five towns: publish after Daniel's check, request indexing, then watch views and WhatsApp leads by page before choosing a third.
 
 ## Key files
 PROJECT.md (this), JOURNEY.md (what was tried and lessons), IDEAS.md (ideas, Free or Paid). README.md (how prices, search and tests work), docs/MOTION.md (the motion system).

@@ -270,6 +270,431 @@
           }
         ]
       }
+    },
+    "Marondera": {
+      "publish": true,
+      "province": "Mashonaland East Province",
+      "district": "Marondera district",
+      "farming_region": "Most of Marondera district is in Natural Region IIa, good farming country with 750 to 1,000 mm of rain a year. Some wards fall in the drier regions III and IV.",
+      "rainfall": "About 850 mm of rain a year, mostly from November to March. January is the wettest month, at about 193 mm.",
+      "cold_months": "Marondera sits high, at about 1,690 m, and its winter is colder than Harare's: June and July nights average about 6°C and days only reach about 19°C. Tilapia feed and grow slowly in cold water and can die near 11 to 12°C, so wait until the water has warmed, from about September, before you stock.",
+      "water": "The district has 135 dams, but only 94 of them were working when the district was last surveyed.",
+      "best_fish": "Tilapia, stocked early in the warm season. The cold winter is the main thing to plan around here, so aim to harvest before June.",
+      "local_note": "Fish ponds are already common here: the district counts 174. Its soils are mostly sandy, and sandy ground lets water seep away, so a pond here usually needs a liner.",
+      "feed_note": "",
+      "sources": {
+        "province": [
+          {
+            "title": "Marondera, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Marondera",
+            "checked": "2026-12-30"
+          }
+        ],
+        "district": [
+          {
+            "title": "Marondera, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Marondera",
+            "checked": "2026-12-30"
+          }
+        ],
+        "farming_region": [
+          {
+            "title": "Marondera District Profile, Food and Nutrition Council",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Marondera-District-Profile.pdf",
+            "checked": "2026-12-30"
+          }
+        ],
+        "rainfall": [
+          {
+            "title": "Marondera, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Marondera",
+            "checked": "2026-12-30"
+          }
+        ],
+        "cold_months": [
+          {
+            "title": "Marondera, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Marondera",
+            "checked": "2026-12-30"
+          },
+          {
+            "title": "Nile tilapia, FAO",
+            "url": "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm",
+            "checked": "2026-12-30"
+          }
+        ],
+        "water": [
+          {
+            "title": "Marondera District Profile, Food and Nutrition Council",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Marondera-District-Profile.pdf",
+            "checked": "2026-12-30"
+          }
+        ],
+        "best_fish": [
+          {
+            "title": "Nile tilapia, FAO",
+            "url": "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm",
+            "checked": "2026-12-30"
+          },
+          {
+            "title": "Marondera, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Marondera",
+            "checked": "2026-12-30"
+          }
+        ],
+        "local_note": [
+          {
+            "title": "Marondera District Profile, Food and Nutrition Council",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Marondera-District-Profile.pdf",
+            "checked": "2026-12-30"
+          }
+        ]
+      }
+    },
+    "Murehwa": {
+      "publish": true,
+      "province": "Mashonaland East Province",
+      "district": "Murehwa district",
+      "farming_region": "Nearly all of Murehwa district is in Natural Region III, which gets 650 to 800 mm of rain a year. Two wards are in the wetter Region II.",
+      "rainfall": "Between 600 and 900 mm of rain a year across the district. It changes a lot from year to year: the average fell from above 800 mm in 2011 to below 500 mm in 2019.",
+      "cold_months": "July nights average about 9°C, and days about 23°C. Tilapia feed and grow slowly in cold water and can die near 11 to 12°C, so stock from about September, once the water warms.",
+      "water": "The district has 31 dams holding about 48,000 megalitres between them. Chivake Dam is one of the larger ones. Rivers include the Nyadire, Inyagui and Shavanhowe.",
+      "best_fish": "Tilapia. Summers are warm enough for good growth, so a pond that stays full through a dry year matters more than the cold.",
+      "local_note": "The district counts 154 fish ponds, so you will find other fish farmers nearby to learn from and sell alongside. More than a quarter of its boreholes were not working when they were surveyed, so check how much water yours gives before you dig.",
+      "feed_note": "",
+      "sources": {
+        "province": [
+          {
+            "title": "Murehwa District, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Murehwa_District",
+            "checked": "2026-12-30"
+          }
+        ],
+        "district": [
+          {
+            "title": "Murehwa District, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Murehwa_District",
+            "checked": "2026-12-30"
+          }
+        ],
+        "farming_region": [
+          {
+            "title": "Murehwa District Profile, Food and Nutrition Council",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Murehwa-District-Profile.pdf",
+            "checked": "2026-12-30"
+          }
+        ],
+        "rainfall": [
+          {
+            "title": "Murehwa District Profile, Food and Nutrition Council",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Murehwa-District-Profile.pdf",
+            "checked": "2026-12-30"
+          }
+        ],
+        "cold_months": [
+          {
+            "title": "Murehwa July weather averages, WeatherAPI",
+            "url": "https://www.weatherapi.com/history/july/q/murehwa-2777306",
+            "checked": "2026-12-30"
+          },
+          {
+            "title": "Nile tilapia, FAO",
+            "url": "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm",
+            "checked": "2026-12-30"
+          }
+        ],
+        "water": [
+          {
+            "title": "Murehwa District Profile, Food and Nutrition Council",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Murehwa-District-Profile.pdf",
+            "checked": "2026-12-30"
+          }
+        ],
+        "best_fish": [
+          {
+            "title": "Nile tilapia, FAO",
+            "url": "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm",
+            "checked": "2026-12-30"
+          },
+          {
+            "title": "Murehwa July weather averages, WeatherAPI",
+            "url": "https://www.weatherapi.com/history/july/q/murehwa-2777306",
+            "checked": "2026-12-30"
+          }
+        ],
+        "local_note": [
+          {
+            "title": "Murehwa District Profile, Food and Nutrition Council",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Murehwa-District-Profile.pdf",
+            "checked": "2026-12-30"
+          }
+        ]
+      }
+    },
+    "Karoi": {
+      "publish": true,
+      "province": "Mashonaland West Province",
+      "district": "Hurungwe district",
+      "farming_region": "Hurungwe district runs from Natural Region IIa, with 750 to 1,000 mm of rain a year, down to the hot, dry Region V, with less than 450 mm.",
+      "rainfall": "Karoi town gets about 800 mm of rain a year, nearly all from November to March. February is the wettest month, at about 190 mm.",
+      "cold_months": "June and July are the coldest months, with nights down to about 8°C and days around 22°C. October is the hottest, at about 30°C. Tilapia feed and grow slowly in cold water and can die near 11 to 12°C, so stock from about September.",
+      "water": "The biggest dams listed in the district are Tengwe Syndicate, at 13 million cubic metres, and Magunje, at 8 million. Rivers include the Angwa, Sanyati and Rukomechi.",
+      "best_fish": "Tilapia. Warm days from September to May give them a long season to grow.",
+      "local_note": "Farmers have raised tilapia in cages in Munandi Dam, near Karoi, since about 2014. Ponds are still rare: the district profile lists only 3, so a pond farmer here has few others to compete with.",
+      "feed_note": "",
+      "sources": {
+        "province": [
+          {
+            "title": "Karoi, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Karoi",
+            "checked": "2026-12-30"
+          }
+        ],
+        "district": [
+          {
+            "title": "Karoi, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Karoi",
+            "checked": "2026-12-30"
+          }
+        ],
+        "farming_region": [
+          {
+            "title": "Hurungwe District Profile, Food and Nutrition Council",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Hurungwe-District-Profile.pdf",
+            "checked": "2026-12-30"
+          }
+        ],
+        "rainfall": [
+          {
+            "title": "Karoi, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Karoi",
+            "checked": "2026-12-30"
+          }
+        ],
+        "cold_months": [
+          {
+            "title": "Karoi, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Karoi",
+            "checked": "2026-12-30"
+          },
+          {
+            "title": "Nile tilapia, FAO",
+            "url": "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm",
+            "checked": "2026-12-30"
+          }
+        ],
+        "water": [
+          {
+            "title": "Hurungwe District Profile, Food and Nutrition Council",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Hurungwe-District-Profile.pdf",
+            "checked": "2026-12-30"
+          }
+        ],
+        "best_fish": [
+          {
+            "title": "Nile tilapia, FAO",
+            "url": "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm",
+            "checked": "2026-12-30"
+          },
+          {
+            "title": "Karoi, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Karoi",
+            "checked": "2026-12-30"
+          }
+        ],
+        "local_note": [
+          {
+            "title": "Karoi's fish farming success story, The Herald (14 March 2016)",
+            "url": "https://www.heraldonline.co.zw/karois-fish-farming-success-story/",
+            "checked": "2026-12-30"
+          },
+          {
+            "title": "Hurungwe District Profile, Food and Nutrition Council",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Hurungwe-District-Profile.pdf",
+            "checked": "2026-12-30"
+          }
+        ]
+      }
+    },
+    "Norton": {
+      "publish": true,
+      "province": "Mashonaland West Province",
+      "district": "Chegutu district",
+      "farming_region": "Most of Chegutu district, which includes Norton, is in Natural Region II, one of the better farming regions.",
+      "rainfall": "Most of the district gets about 650 to 900 mm of rain a year. The three driest wards get about 450 to 600 mm.",
+      "cold_months": "July nights average about 9°C and days about 21°C. Tilapia feed and grow slowly in cold water and can die near 11 to 12°C, so stock from about September, once the water warms.",
+      "water": "Two big lakes are close to Norton: Lake Chivero and Lake Manyame, also called Darwendale Dam.",
+      "best_fish": "Tilapia. Stock from about September so they have the whole warm season to grow before the cool nights of winter.",
+      "local_note": "Be careful with lake water. Tests near Norton found sewage and factory waste reaching the lakes, and Lake Chivero is badly polluted. A borehole that has been tested is the safer choice for a pond.",
+      "feed_note": "",
+      "sources": {
+        "province": [
+          {
+            "title": "Norton, Zimbabwe, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Norton,_Zimbabwe",
+            "checked": "2026-12-30"
+          }
+        ],
+        "district": [
+          {
+            "title": "Chegutu District Profile, Food and Nutrition Council",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Chegutu-District-Profile.pdf",
+            "checked": "2026-12-30"
+          }
+        ],
+        "farming_region": [
+          {
+            "title": "Chegutu District Profile, Food and Nutrition Council",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Chegutu-District-Profile.pdf",
+            "checked": "2026-12-30"
+          }
+        ],
+        "rainfall": [
+          {
+            "title": "Chegutu District Profile, Food and Nutrition Council",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Chegutu-District-Profile.pdf",
+            "checked": "2026-12-30"
+          }
+        ],
+        "cold_months": [
+          {
+            "title": "Norton July weather averages, WeatherAPI",
+            "url": "https://www.weatherapi.com/history/july/q/norton-2777394",
+            "checked": "2026-12-30"
+          },
+          {
+            "title": "Nile tilapia, FAO",
+            "url": "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm",
+            "checked": "2026-12-30"
+          }
+        ],
+        "water": [
+          {
+            "title": "Norton, Zimbabwe, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Norton,_Zimbabwe",
+            "checked": "2026-12-30"
+          },
+          {
+            "title": "Pollution threatens a Zimbabwean town's waters, Global Press Journal (October 2023)",
+            "url": "https://allafrica.com/stories/202310110008.html",
+            "checked": "2026-12-30"
+          }
+        ],
+        "best_fish": [
+          {
+            "title": "Nile tilapia, FAO",
+            "url": "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm",
+            "checked": "2026-12-30"
+          },
+          {
+            "title": "Norton July weather averages, WeatherAPI",
+            "url": "https://www.weatherapi.com/history/july/q/norton-2777394",
+            "checked": "2026-12-30"
+          }
+        ],
+        "local_note": [
+          {
+            "title": "Pollution threatens a Zimbabwean town's waters, Global Press Journal (October 2023)",
+            "url": "https://allafrica.com/stories/202310110008.html",
+            "checked": "2026-12-30"
+          },
+          {
+            "title": "Chegutu District Profile, Food and Nutrition Council",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Chegutu-District-Profile.pdf",
+            "checked": "2026-12-30"
+          }
+        ]
+      }
+    },
+    "Kadoma": {
+      "publish": true,
+      "province": "Mashonaland West Province",
+      "district": "Sanyati district",
+      "farming_region": "Sanyati district, with Kadoma as its capital, covers three farming regions: IIb, III and the drier IV. Long dry spells in the middle of the rains are common.",
+      "rainfall": "About 740 mm of rain a year. January is the wettest month, at about 183 mm, and June to September are almost dry.",
+      "cold_months": "Kadoma is hotter than Harare: October days average 32°C. July is the coldest month, with nights down to about 8.5°C. Tilapia feed and grow slowly in cold water and can die near 11 to 12°C, so stock from about September.",
+      "water": "The city pumps its water from Claw Dam. Rivers in the district include the Munyati and the Muzvezve.",
+      "best_fish": "Tilapia, which like the heat here. In October, the hottest month, watch for fish gulping at the surface early in the morning: it means they are short of oxygen.",
+      "local_note": "Some boreholes in the district dry up between July and October, just when you would be filling a pond to stock. Check that yours lasts through those months before you dig. Government fisheries officers were promoting tilapia ponds in the district in 2024.",
+      "feed_note": "",
+      "sources": {
+        "province": [
+          {
+            "title": "Kadoma, Zimbabwe, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kadoma,_Zimbabwe",
+            "checked": "2026-12-30"
+          }
+        ],
+        "district": [
+          {
+            "title": "Sanyati District Profile, Food and Nutrition Council",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Sanyati-District-Profile.pdf",
+            "checked": "2026-12-30"
+          }
+        ],
+        "farming_region": [
+          {
+            "title": "Sanyati District Profile, Food and Nutrition Council",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Sanyati-District-Profile.pdf",
+            "checked": "2026-12-30"
+          }
+        ],
+        "rainfall": [
+          {
+            "title": "Kadoma, Zimbabwe, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kadoma,_Zimbabwe",
+            "checked": "2026-12-30"
+          }
+        ],
+        "cold_months": [
+          {
+            "title": "Kadoma, Zimbabwe, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kadoma,_Zimbabwe",
+            "checked": "2026-12-30"
+          },
+          {
+            "title": "Nile tilapia, FAO",
+            "url": "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm",
+            "checked": "2026-12-30"
+          }
+        ],
+        "water": [
+          {
+            "title": "Kadoma set to double water supply, The Herald (5 December 2018)",
+            "url": "https://www.pressreader.com/zimbabwe/the-herald-zimbabwe/20181205/281659666114708",
+            "checked": "2026-12-30"
+          },
+          {
+            "title": "Sanyati District Profile, Food and Nutrition Council",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Sanyati-District-Profile.pdf",
+            "checked": "2026-12-30"
+          }
+        ],
+        "best_fish": [
+          {
+            "title": "Nile tilapia, FAO",
+            "url": "https://www.fao.org/fishery/docs/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm",
+            "checked": "2026-12-30"
+          },
+          {
+            "title": "Kadoma, Zimbabwe, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kadoma,_Zimbabwe",
+            "checked": "2026-12-30"
+          }
+        ],
+        "local_note": [
+          {
+            "title": "Sanyati District Profile, Food and Nutrition Council",
+            "url": "https://www.fnc.org.zw/wp-content/uploads/2023/04/Sanyati-District-Profile.pdf",
+            "checked": "2026-12-30"
+          },
+          {
+            "title": "Fish farming creates employers, The Sunday Mail (4 April 2024)",
+            "url": "https://www.heraldonline.co.zw/new-fish-farming-creates-employers/",
+            "checked": "2026-12-30"
+          }
+        ]
+      }
     }
   }
 }
