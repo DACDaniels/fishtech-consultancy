@@ -1,10 +1,10 @@
 <!-- status-header -->
-Status: Live at www.fishtech.co.zw. First guide (bird and predator nets) and town pages (Harare, Masvingo, Chinhoyi) live since 2026-12-21
+Status: Live at www.fishtech.co.zw. First guide (bird and predator nets) and town pages (Harare, Masvingo, Chinhoyi) live since 2026-12-21. Second guide (how many fish in a pond) in review 2026-12-30
 Priority: Occasional
 Next step: Watch Google Search Console; once the first pages are indexed, add the next batch of 5 to 10 towns (Marondera side and Mashonaland West first)
 Money: None recorded here; sales and income are tracked in blueacre-ops
 Blockers: None
-Last updated: 2026-12-21
+Last updated: 2026-12-30
 <!-- /status-header -->
 
 # FishTech Consultancy website: one-page summary
@@ -17,7 +17,7 @@ People in Zimbabwe who want to start or grow fish farming: pond buyers, fingerli
 
 ## How it works (plain English)
 - Static pages built with Astro and hosted on Vercel: home, pond prices, start fish farming in Zimbabwe (with a stocking and feed planner), areas we cover, and a page-not-found page.
-- On the preview branch, the Guides page lists articles by their last update. Each guide shares a layout with sources, a link to the calculator and a tagged WhatsApp button.
+- The Guides page lists articles by their last update. Each guide shares a layout with sources, a link to the calculator and a tagged WhatsApp button.
 - Areas we cover links to published town pages. The build checks each town against the map and price feed and stops if a published fact lacks a source. Drafts stay out of the site and sitemap.
 - Prices are never typed into the code. They come from the WhatsApp assistant's public price feed (ops.fishtech.co.zw/prices.json), saved at build time and refreshed in the visitor's browser.
 - The home page has a pond calculator with a to-scale plan drawing, a coverage map and delivery checker, and cards for the feeder (made to order) and Iris (in development).
@@ -39,7 +39,9 @@ People in Zimbabwe who want to start or grow fish farming: pond buyers, fingerli
 - Rebuilt in Astro on 2026-10-04 with live prices and the new brand; Daniel's review changes on 2026-10-05; final brand (Deep Ocean, Teal and Aqua Glow) and search fixes on 2026-10-09.
 - Live at https://www.fishtech.co.zw (checked 2026-12-08).
 - Connected to the Command Centre hub on 2026-12-08.
-- On 2026-12-21 the guides section and town page generator were built on the preview branch. The guide list is empty and the three towns are drafts.
+- Guides section and town pages went live on 2026-12-21: the nets guide, Harare, Masvingo and Chinhoyi.
+- Checked 2026-12-30: all four pages load, are in the sitemap and are open to Google. Visitors since 21 December (Vercel): Harare 8, nets guide 4, Chinhoyi 3, Masvingo 3. Google indexing itself still has to be read in Search Console.
+- Second guide, how many fish a pond can hold, built 2026-12-30.
 
 ## Next steps
 First batch is live (2026-12-21); indexing requested in Google Search Console. Next batch of 5 to 10 towns only once Search Console shows the first pages indexed. If nothing is indexed by about 18 January 2027, stop and find out why.
